@@ -1,0 +1,34 @@
+Feed: Seeed Studio
+Episode: Mobile Robot Full-Stack Development with ROS 2 & Jetson | Course Intro
+Method: description
+Language: en
+Words: 176
+URL: https://www.youtube.com/watch?v=HA45hK73kpE
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Meet the real robot we’re developing for Seeed Studio’s open-source Mobile Robot Full-Stack Development course. Built around the reComputer Robotics J5012 with NVIDIA Jetson AGX Orin, it brings together a mobile chassis, cameras, LiDAR, and ROS 2.
+
+We start with one navigation run to show how those pieces work together. Set a goal in RViz, then watch the robot stop, resume, and reach its destination. The course takes you through the rest of the stack, from hardware setup and perception to mapping and navigation. To build along, start with Module 1 for Jetson and ROS 2 setup.
+
+Course roadmap, code, and lab instructions
+https://github.com/Seeed-Projects/mobile-robot-full-stack-course
+
+Start with ROS 2 in Module 1
+https://github.com/Seeed-Projects/mobile-robot-full-stack-course/blob/main/docs/M01-Platform-and-Dev-Environment/1.4_Getting_Started_with_ROS2_Humble/README_en_US.md
+
+Onboard computer · reComputer Robotics J5012
+https://www.seeedstudio.com/reComputer-Robotics-J5012-with-GMSL-extension-board-p-6682.html
+
+00:00 Meet the mobile robot
+00:13 reComputer Robotics J5012 onboard computer
+00:35 Robot hardware and sensors
+00:51 Multi-camera vision and AI perception
+01:10 LiDAR point clouds and SLAM mapping
+01:32 Set a goal in RViz and watch the robot navigate
+02:16 Course roadmap and how to get started
+
+This video includes AI-assisted English dubbing.
+
+#ROS2 #NVIDIAJetson #MobileRobotics

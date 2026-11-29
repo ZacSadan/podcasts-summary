@@ -1,0 +1,25 @@
+Feed: Seeed Studio
+Episode: Your GPS Tracker That Can Message via Meshtastic | SenseCAP MeshTracker X1
+Method: description
+Language: en
+Words: 109
+URL: https://www.youtube.com/shorts/sBEk60bBVqI
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+More than just a GPS tracker. Meet the SenseCAP MeshTracker X1 — a compact, IP66 GPS tracker that brings location tracking and off-grid messaging together with Meshtastic.
+
+📍 Accurate GPS positioning with dual-band GNSS (L1 + L5)
+📡 Send and receive messages over the Meshtastic mesh network
+🔋 Up to 5 days of battery life
+💧 IP66-rated protection for outdoor adventures
+📱 Pair with your phone via Bluetooth
+
+Whether you're hiking, exploring the outdoors, or staying connected beyond cellular coverage, X1 helps you share your location and stay in touch.
+
+Track your location. Message off-grid. Stay connected.
+
+🔗 Explore SenseCAP MeshTracker X1: https://www.seeedstudio.com/sensecap-meshtracker-x1-meshtastic-gps-tracker-p-6935.html?utm_source=YouTube&utm_medium=X1
+
+#SeeedStudio #Meshtastic #LoRa #GPS #MeshTracker #OffGridCommunication

@@ -1,0 +1,20 @@
+Feed: Seeed Studio
+Episode: ReBot Tutorial | Setup to Model Training with SenseCraft Robotics
+Method: description
+Language: en
+Words: 92
+URL: https://www.youtube.com/watch?v=z6uS8bLAhag
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+🤖 Teach your reBot Arm to pick up a blue block and place it in a box. In this SenseCraft Robotics tutorial, you’ll train an ACT model on your own demonstrations and test it on the arm.
+
+🛠️ Wire and calibrate the arm → Record pick-and-place demonstrations → Review your dataset → Train an ACT model → Test it on the arm
+
+💬 Stuck on wiring, calibration, or training? Tell us which step you’re on and what you’re seeing in the comments.
+
+🔗 Try SenseCraft Robotics:
+https://sensecraft.seeed.cc/en/robotics?utm_source=youtube&utm_medium=social&utm_campaign=robotics_v1.1&utm_content=rebot_platform_tutorial
+
+#SenseCraftRobotics #ReBotArm #ImitationLearning #PickAndPlace #SeeedStudio

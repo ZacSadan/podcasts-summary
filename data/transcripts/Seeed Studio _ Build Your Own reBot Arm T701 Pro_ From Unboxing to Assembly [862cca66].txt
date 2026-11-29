@@ -1,0 +1,22 @@
+Feed: Seeed Studio
+Episode: Build Your Own reBot Arm T701 Pro: From Unboxing to Assembly
+Method: description
+Language: en
+Words: 110
+URL: https://www.youtube.com/watch?v=D7Cj482WSlQ
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Follow this step-by-step guide to unbox and assemble your reBot Arm T701 Pro, making your first steps into dual-arm robotics more straightforward.
+
+reBot Arm T701 is the open-source dual-arm platform for Physical AI, in Beta verison, with CAD files, BOM, machining files, SDK, and tutorials open-sourced for developers, researchers, and makers!
+
+What's the difference between T701 basic & pro?
+
+Compute: Basic runs on the user's computer via the HighTorque communication board only; Pro has an onboard NVIDIA Jetson Orin NX 16GB and runs standalone
+
+Cameras: Basic has none; Pro adds a RealSense D435i body camera ×1 + RealSense D405 wrist cameras ×2
+
+
+Check it out and hit the star: https://github.com/Seeed-Projects/reBot-Arm-T701

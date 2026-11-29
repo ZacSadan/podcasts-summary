@@ -1,0 +1,15 @@
+Feed: Seeed Studio
+Episode: Build Your Own reBot Arm T701: From Unboxing to Assembly
+Method: description
+Language: en
+Words: 56
+URL: https://www.youtube.com/watch?v=x3CkpDcxyFI
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Follow this step-by-step guide to unbox and assemble your reBot Arm T701 basic, making your first steps into dual-arm robotics straightforward.
+
+reBot Arm T701: An Open-Source Dual-Arm Platform for Physical AI, in Beta version, with CAD files, BOM, machining files, SDK, and tutorials available on open-source GitHub repo! 
+
+Check it out and hit the star: https://github.com/Seeed-Projects/reBot-DevArm#-meet-the-bimanual-rebot-arm-t701

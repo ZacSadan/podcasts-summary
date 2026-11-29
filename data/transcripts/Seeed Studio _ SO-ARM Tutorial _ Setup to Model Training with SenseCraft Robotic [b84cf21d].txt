@@ -1,0 +1,20 @@
+Feed: Seeed Studio
+Episode: SO-ARM Tutorial | Setup to Model Training with SenseCraft Robotics
+Method: description
+Language: en
+Words: 89
+URL: https://www.youtube.com/watch?v=jMIWgzzxjrs
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+🤖 Teach your SO-ARM to pick up a blue block and place it in a box. In this hands-on SenseCraft Robotics tutorial, you’ll demonstrate the task, train a model on your examples, and run it on your robot arm.
+
+🛠️ Connect your robot arms → Record pick-and-place demonstrations → Prepare your dataset → Train the model → Run it on your SO-ARM
+
+💬 Stuck on a step? Tell us which one and paste the error message in the comments.
+
+🔗 Try SenseCraft Robotics:
+https://sensecraft.seeed.cc/en/robotics?utm_source=youtube&utm_medium=social&utm_campaign=robotics_v1.1&utm_content=soarm_platform_tutorial_zh
+
+#SenseCraftRobotics #SOARM #ImitationLearning #PickAndPlace #SeeedStudio

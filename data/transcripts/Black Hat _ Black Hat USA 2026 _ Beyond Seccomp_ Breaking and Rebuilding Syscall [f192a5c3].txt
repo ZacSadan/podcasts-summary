@@ -1,0 +1,24 @@
+Feed: Black Hat
+Episode: Black Hat USA 2026 | Beyond Seccomp: Breaking and Rebuilding Syscall Filtering for Microservices
+Method: description
+Language: en
+Words: 383
+URL: https://www.youtube.com/watch?v=4WAqCqWb-SY
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+In cloud-native environments, system calls serve as both the primary attack surface and the last line of defense for containers. However, widely deployed commercial container security tools still inherit structural design limitations that create critical blind spots when protecting microservices.
+
+First, stateless static filtering mechanisms remain fundamentally blind to logic-oriented attacks (e.g., Log4j exploitation) where the malicious behavior emerges from the execution sequence itself rather than from individual system calls. Second, existing dynamic enforcement tools suffer from reactive termination delays: while some syscalls may abort upon detecting a pending signal mid-execution, certain malicious syscalls (e.g., specific file writes) can successfully complete their operations in the kernel before the asynchronous SIGKILL signal can terminate the process. Third, traditional operator-based policy deployment introduces a physical delay when loading policies into the kernel. This creates an initialization gap of roughly one second, during which attackers can launch automated exploits (e.g., repeatedly issuing kubectl exec commands during pod startup) to exfiltrate sensitive files before defenses become active.
+
+In this Briefing, we expose these persistent vulnerabilities and introduce a Stateful Syscall Defense Methodology designed to address these long-standing challenges. Our approach combines three core techniques. First, a sequential enforcement mechanism tracks thread-level execution flows with O(1) overhead, enabling the system to sever abnormal control transitions in real time. Second, an inline preemptive enforcement mechanism leverages LSM-BPF (Linux Security Modules, Berkeley Packet Filter) to intercept and block malicious operations before actual kernel execution. By shifting the enforcement mechanism from delayed signal-based termination (SIGKILL) to inline LSM hooks that directly return error codes, it effectively eliminates the delayed-termination vulnerability. Third, an atomic policy enforcement technique uses Open Container Initiative (OCI) hooks to inject policies at the earliest possible moment, eliminating the container initialization security gap.
+
+Through live demonstrations, we will show how these techniques successfully defeat real-world threats that bypass existing state-of-the-art tools, including Log4j exploit chains, delayed-termination exploits, and initialization-phase race attacks. This work provides a practical blueprint for building highly programmable, ultra-precise syscall defenses capable of atomic, stateful evaluation without requiring custom kernel modifications.
+
+Jin Her |  MS Student, Incheon National University, Republic of Korea
+Chihyeon Cho |  MS Student, Incheon National University, Republic of Korea
+Jaehyun Nam |  Assistant Professor, Dankook University, Republic of Korea
+Seungsoo Lee |  Associate Professor, Incheon National University, Republic of Korea
+
+https://blackhat.com/us-26/briefings/schedule/?#beyond-seccomp-breaking-and-rebuilding-syscall-filtering-for-microservices-52672
