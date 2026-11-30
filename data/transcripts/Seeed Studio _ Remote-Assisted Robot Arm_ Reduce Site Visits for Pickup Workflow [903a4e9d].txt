@@ -1,0 +1,27 @@
+Feed: Seeed Studio
+Episode: Remote-Assisted Robot Arm: Reduce Site Visits for Pickup Workflows
+Method: description
+Language: en
+Words: 123
+URL: https://www.youtube.com/watch?v=nf1dIMvFUug
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+The workcell can run. The person who can approve the action can’t always be there.
+
+This reference design connects live wrist-camera perception, remote browser control, on-device detection and CAN-based arm actuation into one assisted workflow. A remote operator reviews the scene, guides the task, and the arm completes it locally. No on-site industrial PC is required.
+
+What you’ll find in the Reference Design:
+• System architecture
+• Supported hardware
+• Eye-in-hand setup and deployment guide
+• On-device YOLO / ArUco vision
+• MCP tools for AI agent control
+• Virtual sandbox and ONNX policy path
+
+The full Reference Design link is pinned in the comments.
+
+Which step in your workflow still needs someone to be physically present?
+
+#Solution #reCamera #Robotics #EdgeAI #RemoteOperations #IndustrialAutomation
