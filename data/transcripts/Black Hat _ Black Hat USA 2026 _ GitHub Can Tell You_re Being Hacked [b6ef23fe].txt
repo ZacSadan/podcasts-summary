@@ -1,0 +1,22 @@
+Feed: Black Hat
+Episode: Black Hat USA 2026 | GitHub Can Tell You're Being Hacked
+Method: description
+Language: en
+Words: 301
+URL: https://www.youtube.com/watch?v=i4FQmo2AN18
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Open-source repositories are critical infrastructure, yet GitHub - where supply chain attacks often originate - remains largely unmonitored. We studied dozens of real-world supply chain attacks spanning 2018–2026 and built a behavioral anomaly scoring model to determine what defenders can detect from GitHub platform telemetry combined with direct Git object-level inspection. For the attack classes that defined 2025–2026 - tag poisoning, workflow abuse, and credential-driven repository takeover - our model produces actionable detection signals in over 75% of cases. Crucially, we also mapped exactly where the blind spots are: which attack techniques are invisible to audit logs and require different detection approaches.
+
+Our research draws on years of work in this space, including a prior disclosure to GitHub Security of a stealthier, traceless alternative to the tag-rewriting technique. We worked with GitHub to introduce signals that make this class of anomaly detectable.
+
+We operationalized these findings into GitHub Threat Detector (https://github.com/morwn/github-threat-detector), an open-source tool that applies EDR-style behavioral baselining to the development platform itself. The tool's heuristic analyzers - covering CI/CD pipeline abuse, release tampering, commit forgery, social engineering patterns, push anomalies, git object integrity, and a novel class of AI workflow prompt injection - are each mapped to specific real-world attacks. The same event data powers incident response - reconstructing the full attack timeline to determine which tokens were compromised, which releases were tampered, and what the downstream blast radius is. We validated both capabilities against the Aqua Security Trivy breach (hackerbot-claw, February 2026), recovering the full four-phase kill-chain - from reconnaissance through exfiltration.
+
+This Briefing presents the attack-class taxonomy, the scoring model, the detection gaps, and a live demonstration - giving attendees both the strategic framework and the operational capability to monitor their GitHub organizations.
+
+Mor Weinberger |  Software Architect, Echo
+Yossi Weizman |  Principal Security Researcher, Microsoft
+
+https://blackhat.com/us-26/briefings/schedule/?#github-can-tell-youre-being-hacked-youre-just-not-listening-building-edr-for-github-from-its-own-event-stream-53981

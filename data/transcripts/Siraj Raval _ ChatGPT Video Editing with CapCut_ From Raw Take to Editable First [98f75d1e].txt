@@ -1,0 +1,46 @@
+Feed: Siraj Raval
+Episode: ChatGPT Video Editing with CapCut: From Raw Take to Editable First Draft
+Method: description
+Language: en
+Words: 260
+URL: https://www.youtube.com/watch?v=i4EUx95wdMo
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt?utm_medium=social&utm_source=youtube&utm_campaign=sirajraval20261118Web
+Want the full workflow and creator resource pack? Comment "CapCut" to get them.
+
+The CapCut plugin is now available in ChatGPT! It brings conversational AI video generation and editing into ChatGPT, together with CapCut template materials.
+In the U.S., open the ChatGPT Desktop App, find the CapCut plugin in the plugin directory, and install it to get started.
+In other supported regions, follow the installation steps at: https://www.capcut.com/resource/how-to-use-capcut-in-chatgpt?utm_medium=social&utm_source=youtube&utm_campaign=sirajraval20261118Web
+Once installed, you can use it across desktop, web, and mobile.
+
+ChatGPT video editing is real now. I took one raw talking head take and turned it into an editable first draft using the CapCut ChatGPT plugin: review the plan, revise one thing by conversation, then refine the editable project yourself in CapCut. This AI video editing workflow shows every step.
+Sponsored by CapCut. #ad
+
+Try ChatGPT and CapCut with your own material through the link in my description.
+
+Chapters
+00:00 Before and after
+00:48 Disclosure
+00:58 What the CapCut ChatGPT plugin is
+01:17 Setup and connecting the plugin
+01:59 The input and the first prompt
+02:40 The plan ChatGPT proposes
+03:32 CapCut builds the first draft
+04:09 One revision by conversation
+04:55 Before and after the revision
+05:18 The project link, the editable timeline and refinement in CapCut PC
+06:01 A caption corrected by hand, replayed
+06:20 How a reusable Skill works
+06:44 Recap of the workflow
+07:07 Final result
+
+Subscribe for more real-world AI builds: https://youtube.com/@SirajRaval
+Business inquiries: hello@sirajraval.com
+X: https://x.com/sirajraval
+Instagram: https://instagram.com/sirajraval
+LinkedIn: https://linkedin.com/in/sirajraval
+
+#CapCut #CapCutDidThat #CapCutWeb #ChatGPT #ChatGPT_Partner #CapCutWorld #capcutaivideoeditor #capcutchatgptplugin #capcutchatgpt #capcutmcp #CapCutTutorial #AiVideoMaker #AIVideoEditingAssistant #VideoEditingSoftware

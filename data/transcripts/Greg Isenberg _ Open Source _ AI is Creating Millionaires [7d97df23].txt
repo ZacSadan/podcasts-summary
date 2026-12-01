@@ -1,0 +1,76 @@
+Feed: Greg Isenberg
+Episode: Open Source + AI is Creating Millionaires
+Method: description
+Language: en
+Words: 788
+URL: https://www.youtube.com/watch?v=MVUWsJIktdA
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+I sit down with Elie, the founder behind Inbox Zero and Rakazo, to break down how open source businesses make money. Elie sorts open source into packages, infrastructure, and SaaS, then shows how open source SaaS charges a monthly subscription like any other SaaS. We cover why AI makes this open source's moment, how Rakazo drew about 250 contributors soon after launch, and how licenses, self-hosting, and on-premise deals shape the business. Elie also explains why Cal.com and Dub went closed source and which businesses he'd keep closed. If you want to build the open source version of a closed-source product, this episode gives you the playbook.
+
+Timestamps
+
+00:00 – Intro
+02:21 – Open Source Clearly Explained
+03:55 – Different types Open Source
+07:06 – Why Open Source Is Having a Moment
+09:11 – Agents Prefer Open Source
+11:59 – How Open Source Companies Make Money
+15:12 – Why People Contribute
+16:59 – Getting Your First Stars
+21:58 – Does Open Source mean Free?
+25:19 – Forking, Copying, and Licenses
+28:51 – Why Cal.com and Dub Went Closed Source
+31:10 – Enterprise Deals
+34:22 – Should You Open Source Your Business?
+36:12 – Small Teams at $1M ARR by 2027
+37:10 – Closing Thoughts
+
+Key Points
+
+• Open source SaaS sells the hosted version on a subscription: Rakazo at $15 a month, Inbox Zero at $20, Papermark at €24.
+• Most buyers pay for hosting, since self-hosting means a server, security work, and $20 to $100 a month in costs.
+• AI makes code cheap to build, so founders share it freely and contributors fix bugs with their own agents.
+• The license sets what others can do with your code, from MIT and Apache 2.0 to AGPL v3, BUSL, and SSPL.
+• On-premise deployments drive large enterprise deals, like GitLab's $10M contracts and Inbox Zero's $100K ones.
+• Open source works best in broad markets with closed-source leaders, and adds little for a niche app for plumbers.
+
+Numbered Section Summaries
+
+1. What Open Source Means 
+
+Elie gives two definitions. For most people, open source means the code sits on GitHub where anyone can read it. The strict definition depends on the license file in the repo, and Elie ties that license to how open source startups defend and monetize their products.
+
+2. Packages, Infra, and SaaS 
+
+Packages like Zod and Lodash help their makers' CVs and consulting work and earn little directly. Databases and developer tools like MongoDB and HashiCorp became the biggest companies in the group, and I guess MongoDB at $10B to $15B before Elie puts it near $30B. The episode focuses on full-stack SaaS that needs a database, a server, and a front end: Inbox Zero, Rakazo, Papermark, PostHog, Postiz, Supabase, Sentry, and GitLab.
+
+3. Why Open Source Is Having a Moment 
+
+AI makes code cheap to write, so founders feel safe sharing a product that took three days to build, where six months of work once felt too risky to give away. Ricazo has about 250 contributors and hundreds of bots improving it, compared with 13,000 stars and few outside contributions for three-year-old Inbox Zero; contributors come to build their CVs or to shape a product they self-host. Elie shares Theo's point that agents pick the open source option when all else is equal, and he says product quality still decides the winner, as Cal.com and Dub show.
+
+4. How Open Source SaaS Makes Money 
+
+Inbox Zero makes tens of thousands of dollars a month, Rakazo reached $5K a month in its first weeks of monetization, and Papermark, a DocuSign alternative built by a husband-and-wife team, makes $4M ARR. Postiz has reached $5M ARR, and Cal.com passed $7M during its years as an open company. On Papermark's and Postiz's sites, the words "open source" show up mostly in testimonials, and Elie says Postiz's growth levers would work for a closed-source startup too.
+
+5. Trend Jacking and First Stars 
+
+Rakazo earned thousands of stars early because Elie built it the day after GrokBot launched and pitched it as an open source GrokBot built in a day. I call this trend jacking, and I watch X to spot rising products early. Kevin Rose launched SigNU Doc against an $8,100-a-year DocuSign bill for a 15-person team and got 4.4 million views; Elie points out that Documenso already exists, and I see room for many takes on one market.
+
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/
+
+FIND ELIE ON SOCIAL
+
+X/Twitter: https://x.com/elie2222
+Youtube: https://www.youtube.com/elie2222
