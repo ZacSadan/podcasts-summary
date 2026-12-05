@@ -1,0 +1,17 @@
+Feed: Black Hat
+Episode: SecTor 2026 Highlights
+Method: description
+Language: en
+Words: 77
+URL: https://www.youtube.com/watch?v=n_q3sQCAxWY
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Experience the highlights from Sector 2026, where cybersecurity professionals gathered to exchange ideas, explore emerging challenges, and engage with the latest developments shaping the industry.
+ 
+From Keynotes and educational sessions to networking opportunities and activities throughout the event, Sector delivered valuable insights and connections for security practitioners, business leaders, researchers, and technology providers. 
+
+Watch the recap and see what made Sector 2026 a standout event for the cybersecurity community.
+ 
+Learn more about Sector and upcoming events: https://blackhat.com/

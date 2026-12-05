@@ -1,0 +1,70 @@
+Feed: mreflow
+Episode: AI News: Did AI Just Break The Entire Internet?
+Method: description
+Language: en
+Words: 335
+URL: https://www.youtube.com/watch?v=vWbrjkqwXkQ
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Learn more about @OpenAI GPT-Live 1.1 here: https://developers.openai.com/api/docs/models/gpt-live-1.1
+
+Did AI just put internet security at risk? The NSA issues an urgent encryption warning, Bitcoin plunges, and major tech companies rush to respond. Plus, Jensen Huang returns as NVIDIA CEO and faces a Senate hearing, I test Google's new Gemini 4 Live voice model, and try out Google's Pillowfort AI game maker. We've also got new AI models from Amazon, Z.ai, and MiniMax, along with a rapid-fire roundup of the latest AI news from the past two weeks.
+
+Sharing the latest news and advancements in AI
+
+Discover More:
+🛠️ Explore AI Tools & News: https://futuretools.io/
+📰 Weekly Newsletter: https://futuretools.io/newsletter
+
+Socials:
+❌ Twiter/X: https://x.com/mreflow
+🖼️ Instagram: https://instagram.com/mr.eflow
+🧵 Threads: https://www.threads.net/@mr.eflow
+🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/
+👍 Facebook: https://www.facebook.com/mattrwolfe
+
+Resources From Today's Video:
+Encryption Statement: https://openai.com/index/joint-statement-post-quantum-cryptography/
+Jensen Huang Returns: https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+Senate Hearing: https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls
+Amazon Ergo: https://artificialanalysis.ai/models/amazon-ergo
+Model Benchmarks: https://www.buseybench.com/leaderboard
+Gemini 4 Live: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+Try Pillowfort: https://labs.google/pillowfort
+Claude Desktop Apps: https://claude.com/resources/articles/install-as-app
+ChatGPT Dots: https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/
+Claude on Apple Watch: https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/
+Grok Build: https://grok.com/news/cursor-is-now-grok-build
+Google AI Training Controls: https://blog.google/products-and-platforms/products/search/search-services-history-controls/
+MedGemma 2: https://blog.google/innovation-and-ai/technology/health/medgemma-2/
+MAI Transcribe 2.5: https://microsoft.ai/news/mai-transcribe-2-5/
+Meta Muse Charm: https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date
+
+Let’s work together!
+- Brand, sponsorship & business inquiries: business@mattwolfe.com
+
+#AINews #AITools #artificialintelligence 
+
+Timestamps:
+00:00 AI Encryption Warning and Bitcoin Crash
+07:58 OpenAI GPT Live 1.1 and Standby Mode (Sponsor)
+09:02 Jensen Huang Returns to NVIDIA and Faces the Senate
+12:59 Amazon Launches Ergo Open-Weight AI
+13:42 Z.ai Releases GLM-5.4
+14:22 MiniMax-M4 and Huawei AI Chips
+15:29 Comparing the Three Models on Beauty Bench
+16:55 Gemini 4 Live, Live Translate and Gemini Glasses
+20:53 Google Pillowfort AI Game Builder
+25:00 ChatGPT Turns Four Years Old
+25:10 Claude Artifacts Can Now Be Installed as Apps
+25:48 OpenAI Dots Expands to ChatGPT Plus
+26:03 ChatGPT Wallet Comes to Plus
+26:21 Claude Launches on Apple Watch
+26:38 Cursor Rebrands as Groq Build
+27:02 Google Adds AI Training Opt-Out for Search
+27:19 Google MedGemma 2 and Microsoft MAI Transcribe 2.5
+27:35 Meta Muse Charm Goes on Sale
+27:53 Meta Muse Comes to Instagram DMs
+28:05 Final Thoughts

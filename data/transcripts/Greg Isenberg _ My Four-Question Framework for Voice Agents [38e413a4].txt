@@ -1,0 +1,58 @@
+Feed: Greg Isenberg
+Episode: My Four-Question Framework for Voice Agents
+Method: description
+Language: en
+Words: 442
+URL: https://www.youtube.com/shorts/yB_OegSxL2Q
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Google's most advanced audio models are LIVE, try them for yourself:
+Gemini 3.8 Live: https://startup-ideas-pod.link/gemini-3.8-live
+Gemini 3.5 Transcribe https://startup-ideas-pod.link/gemini-3.5-transcribe
+Gemini 3.5 Live Translate: https://startup-ideas-pod.link/gemini-3.5-live-translate
+Gemini 3.8 Flash TTS: https://startup-ideas-pod.link/gemini-3.8-flash-tts
+
+In this solo masterclass, I break down voice AI for non-technical builders. I explain why the last four months turned voice AI into a real business, then walk through the full stack, from models to testing tools. Using Google's Gemini 3.8 Live, I show three ways to build an after-hours receptionist, plus the repos, skills, and MCPs I'd start with. I share the lessons teams running real voice agents keep repeating and my four-question framework for voice AI ideas. I close with two startup ideas, an AI secret shopper and a camera-based repair triage tool, with who pays, what to build first, and how I'd grow each one.
+
+And a special thank you to Google for supporting the podcast. 
+
+Key Points
+
+• Only 56% of the 70 million business calls Invoca tracked reached a person, and each missed call is lost revenue.
+• New speech-to-speech models reply in under a second and cost around 10 cents for a five-minute call.
+• Every voice AI product sits on the same stack: models, frameworks, managed platforms, channels, testing, and vertical apps.
+• Short sentences, spoken pauses, and read-backs of key details make an agent sound like a person.
+• The best ideas are narrow: people already call, a missed call costs money, the job has a clear end, and the result lands in a calendar or CRM.
+• An AI secret shopper and camera-based repair triage are my two startup ideas for voice AI right now.
+
+Links & Resources
+
+• Gemini Live API Examples — https://github.com/google-gemini/gemini-live-api-examples
+• Gemini skills — https://github.com/google-gemini/gemini-skills (install: npx skills add google-gemini/gemini-skills --skill gemini-live-api-dev --global)
+• Gemini Docs MCP — https://ai.google.dev/gemini-api/docs/coding-agents
+• Google's Gemini audio launch post — https://blog.google/innovation-and-ai/technology/developers-tools/build-real-time-voice-applications-gemini-audio/
+• LiveKit Agents — https://github.com/livekit/agents
+• LiveKit skill — npx skills add livekit/agent-skills --skill livekit-agents
+• LiveKit Docs MCP — https://docs.livekit.io/intro/mcp-server.md
+• MCP support in LiveKit Agents — https://docs.livekit.io/agents/logic/tools/mcp/
+• Pipecat — https://github.com/pipecat-ai/pipecat
+• Pipecat Gemini Live starters — https://github.com/pipecat-ai/pipecat-examples/tree/main/gemini-live-starters/phone-bot
+• Pipecat demo line — 1-970-LIVE-API (1-970-548-3274)
+• Vapi MCP — https://mcp.vapi.ai/mcp
+• Retell MCP — mcp.retellai.com
+• ElevenLabs MCP — https://elevenlabs.io/blog/introducing-elevenlabs-mcp
+• Sesame CSM (open model) — https://github.com/SesameAILabs/csm
+• Kyutai Moshi (open model) — https://github.com/kyutai-labs/moshi
+• Block Dessa (waitlist) — block.xyz/dessa
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/

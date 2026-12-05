@@ -1,0 +1,36 @@
+Feed: Seeed Studio
+Episode: Building an AI-Powered PCB Inspection System in Half a Day | reCamera Pro
+Method: description
+Language: en
+Words: 150
+URL: https://www.youtube.com/watch?v=zCmLIZR054Y
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Automate your PCB components detection using reCamera PrTo .
+This setup identifies missing ICs and capacitors on circuit boards. We built a compact PCB inspection system using reCamera Pro, a rotary platform, controlled lighting, and on-device AI.
+In this demo, the system checks for missing ICs, connectors, and capacitors.
+Why reCamera Pro?
+- All-in-one camera and AI computing
+- 8MP imaging with interchangeable M12 lenses
+- On-device AI inference
+- Built-in Web UI and AI model management
+- Flexible interfaces for industrial system integration
+Bringing edge AI into industrial visual inspection workflows is easier than you think.
+What other inspection tasks would you like to explore? Solder joint defects, solder paste inspection, assembly verification, or something else?
+Let us know in the comments!
+
+Original inspiration by Mukesh Sankhla:
+https://www.hackster.io/Mukesh_Sankhla/edge-ai-based-multi-stage-visual-inspection-system-a6c8a6
+
+Learn more about reCamera Pro:
+https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&utm_medium=social&utm_campaign=youtube_PCB_Component_Inspection
+
+Wiki Guide:
+https://wiki.seeedstudio.com/recamera_pro_aoi_demo/?utm_source=youtube&utm_medium=social&utm_campaign=youtube_PCB_Component_Inspection
+
+💬 Contact Us:
+techsupport@seeed.io
+
+#reCamera #reCameraPro #theGotoAIcameraforYOLOattheedge #MachineVision #PCBInspection #IndustrialAutomation #QualityControl #ComputerVision
