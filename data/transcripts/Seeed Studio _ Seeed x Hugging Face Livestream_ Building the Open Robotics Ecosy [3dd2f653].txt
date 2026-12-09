@@ -1,0 +1,15 @@
+Feed: Seeed Studio
+Episode: Seeed x Hugging Face Livestream: Building the Open Robotics Ecosystem
+Method: description
+Language: en
+Words: 101
+URL: https://www.youtube.com/watch?v=DgY5nR9Crak
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+In this livestream, we invite to walk through all audiences about how to build with open hardware in robot learning developing pipeline, together with all developer communities and ecosystems! We'll showcase the most adorable Microduck! And also illustrating the workflow of building reBot B601 & T701 arms with Hugging Face LeRobot.
+
+For all of you in Shenzhen China this week, feel free to come to MakerFaire to find the Seeed and Hugging Face booths there, and get more insights and experiences from on-site workshops and panels at MFSZ26! Looking forward to seeing you soon!
+
+Learn more about reBot arm series: https://github.com/Seeed-Projects/reBot-DevArm
