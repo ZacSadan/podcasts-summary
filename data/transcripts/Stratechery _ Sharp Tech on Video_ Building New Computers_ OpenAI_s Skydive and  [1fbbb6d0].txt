@@ -1,0 +1,11 @@
+Feed: Stratechery
+Episode: Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats
+Method: description
+Language: en
+Words: 110
+URL: https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Sharp Tech is, for the first time, available on video. You have two ways you can watch it: on YouTube or Spotify. YouTube Spotify In addition, on Sunday there will be a subscriber-only episode on the subscriber-only feed; this week’s topics include debugging software, agents and personal finance, the “Why Not?” era, Sports worries, watches, movies, and more. If you haven’t yet added your subscriber feed to your podcast player, you can do so at sharptech.fm . We are going to send out these emails about new videos every week; if you don’t want to receive them, you can update your email preferences on Passport : Have a great weekend!

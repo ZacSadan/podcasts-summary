@@ -1,0 +1,66 @@
+Feed: Greg Isenberg
+Episode: Feeling behind on AI? You're probably ahead
+Method: description
+Language: en
+Words: 802
+URL: https://www.youtube.com/shorts/0uwWzdWdaWg
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+I bring Dan Shipper from Every on the pod to demo Skydive, an agent you talk to while it uses your computer in real time. Dan runs it live on my Twitter, has it find a tweet worth discussing, and has it write a Google Doc pitching Skydive to me and my audience, all by voice. We cover how Skydive compares with earlier computer use, what it costs, and the hands-free moments where Dan reaches for it. Then we get into what it means for builders: apps designed for agent users, AI bans as openings, and why playing with new tools pays off right now.
+
+Key Points
+
+• Skydive keeps me in the loop with real-time voice, so I can redirect it mid-task.
+• It moves faster than a person on a mouse and keyboard, fast enough to play Hearthstone.
+• Dan gets about 5 hours a week on OpenAI's Pro plan, so he saves Skydive for hands-free moments like cooking dinner.
+• Agents raise the ceiling on app complexity, since the agent reads the interface and the person sees the results.
+• Sites that block AI agents, like Amazon with Muse, open room for AI-native competitors.
+• The best move right now is to play with it and map what it can do.
+
+Numbered Section Summaries
+
+1. The First Live Demo 
+
+Dan opens Skydive from a small icon and asks it, by voice, to open my Twitter in a new tab and find a tweet worth discussing on the show. He then has it open a Google Doc and pitch Skydive to me and my audience, based on what I usually tweet about. It moves quick, and a few spoken requests turn into a full brief.
+
+2. How It Differs From Computer Use 
+
+Dan sees Skydive as the same kind of tool as earlier computer use, with big gains in speed and accuracy. Earlier computer use ran asynchronously: you defined the task up front, sent the agent off, and had a hard time stepping in. With Skydive I stay in the loop the whole time and steer it by voice as it works.
+
+3. Cost and When to Use It 
+
+On OpenAI's Pro plan, Dan estimates about 5 hours of use a week before limits kick in, so all-day use fits a billionaire's budget for now. For most work he still types or talks through Monologue, Every's speech-to-text app. He reaches for Skydive when his hands are busy or he wants distance from the desk, like cooking dinner or sitting on the daybed in his office with a notebook in his lap, watching the monitor from across the room.
+
+4. Building for Two Kinds of Users 
+
+Skydive runs on the same rails humans use, so builders can ship apps the usual way and the agent uses them far faster than a person. Dan points to an idea he heard from Jason Fried: one platform now serves two user groups, agents doing high-volume work with some slop and humans moving slower with more thought behind each action. Agents also raise the bar for app complexity, with more settings and options, since the agent reads the interface and the person sees the results.
+
+5. Your AI Ban Is My Opportunity 
+
+I bring up Amazon blocking Muse and banks keeping AI agents off their sites. When a big player takes a public stance against agents, I see market share for whoever builds the AI-native version of that service. Dan sums it up: your AI ban is my opportunity.
+
+6. Hyper-Complex Tasks 
+
+Dan shares a clip from Every's internal platform for use cases: designer Tyler Nishida's Skydive playing Hearthstone faster than a human. Dan says this level of computer use would have seemed out of reach six months ago. Games carry a risk of bans, so he points builders toward other hyper-complex work, like 3D modeling, where you set Skydive loose and let it run.
+
+7. Play Over FOMO 
+
+I compare this moment to the early App Store, when the first apps were simple and Uber, DoorDash, and Instagram arrived years later. I expect this cycle to move faster, and I plan to spend the holiday break pushing Skydive to find surprising uses. Dan adds that anyone who feels behind is probably way ahead, and that most of the first-wave GPT-3 use cases are dead now. His advice: play with it, follow what feels creative, and trace where it works and where it falls short.
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/
+
+FIND DAN ON SOCIAL
+
+X/Twitter: https://x.com/danshipper
+Youtube: https://www.youtube.com/@EveryInc/videos
+Every: https://every.to/

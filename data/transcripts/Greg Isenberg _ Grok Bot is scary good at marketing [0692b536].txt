@@ -1,0 +1,79 @@
+Feed: Greg Isenberg
+Episode: Grok Bot is scary good at marketing
+Method: description
+Language: en
+Words: 834
+URL: https://www.youtube.com/watch?v=d-M1mV0rUmc
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Nano Banana 3, Google's most advanced image model is LIVE, try them for yourself: https://startup-ideas-pod.link/nano-banana-3
+
+James Dickerson, the Boring Marketer, joins me to show how he turns Grok Bot into a full growth team with Treg, a tool that gives an agent one key to marketing and sales APIs. He connects Treg through OAuth, spins up about 20 specialist sub-agents, and runs a live ad spy that pulls Meta ads from 11 DTC brands for about six cents. We spend a good chunk of the episode on eval-based loops and the company brain, where agents log what worked each week and feed it back into their skills. James also shares his tests on which models win at which marketing tasks, and why skills still matter as models get smarter.
+
+Timestamps
+
+00:00 – Intro
+02:30 – Sponsor: Google
+04:13 – Treg Overview
+08:22 – Building a Growth Team in Grok Bot
+14:56 – Eval Loops and the Company Brain
+20:56 – Inside the Grok Bot Demo
+23:25 – Standing Out When Everyone Has the Same Tools
+28:11 – Group Chats vs. Sub-Agents
+30:00 – The Six-Cent Ad Spy
+35:36 – Matching Models and Skills to Marketing Tasks
+38:58 – Swipe File Showcase
+40:17 – From Swipe File to Service
+42:34 – Closing Thoughts
+
+Key Points
+
+• Treg gives an agent one key for scraping, SEO, enrichment, ads, and social posting.
+• Grok Bot connects to Treg through OAuth and built about 20 specialist sub-agents in minutes.
+• Eval-based loops feed each week's results back into your skills, and small gains compound.
+• Pulling live Meta ads from 11 DTC brands cost about six cents.
+• In James's tests, Sol, Opus, and Gemini each lead on different marketing tasks.
+• Skills still raise output quality as models improve.
+
+Numbered Section Summaries
+
+1. One Key for Every Growth Tool 
+
+James used to juggle Exa, Perplexity, and Firecrawl, plus a separate key for every agent he built. He now runs almost everything through Treg, which works like OpenRouter for marketing and sales tools, with one key, one bill, and access to scrapers like Scrape Creators, SEO and AEO data, Google Search Console, Google Analytics, social posting, and ads. For email enrichment, Treg runs a waterfall across Hunter, Apollo, and FullEnrich until it finds the address.
+
+2. Turning Grok Bot Into a Growth Team 
+
+James sent his main Grok Bot the Treg URL, clicked through an OAuth modal, and hit allow. He then asked it to build a full team, and within minutes he had about 20 sub-agents, including a scraper, an ad campaign specialist, an outbound list builder, an enrichment specialist, and an SEO and AEO specialist. He loads his open source marketing skills into Grok Bot and points it at a company brain in a tool like Obsidian.
+
+3. Eval-Based Loops for Marketing 
+
+An eval is a test where you already know what a great answer looks like, and a loop keeps a change only when the score goes up. James applies this to marketing: each week an agent collects the assets and their stats, a judge agent looks for statistically significant patterns, and the learnings go back into the skills. A 2% or 3% gain each week compounds into a big difference in your growth over time.
+
+4. Growth Hacking at Agent Speed 
+
+James compares this to growth hacking around 2012, when Sean Ellis and others applied the scientific method to marketing with a backlog of experiments, briefs, launches, and data reviews. Agents now handle that manual work much faster and write the results to the brain. James also turned his whole system into an MCP, so everyone on his team works from the same data, skills, and log.
+
+5. Standing Out When Everyone Has the Same Tools 
+
+Anyone's agent can reach the same growth APIs and the same open source skills, so the loop becomes the edge, and teams with flat processes stay flat. I remember the Warby Parker era, when every new DTC brand looked the same, and the key to marketing is still to stop the scroll. James suggests zigging while others zag with IRL events, real community, or a week spent on one piece that's 10x better, and I add two angles to explore: underserved channels and underserved ICPs.
+
+6. Matching Models to Tasks 
+
+James ran marketing evals with human and AI judges across several models. Sol won many tasks and scored over two times better on long sales pages, Opus led on video editing and copywriting, and Gemini led on Google-heavy work like search ads and YouTube packaging. His tests also show that skills add to every model's score as the models improve.
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/
+
+FIND JAMES ON SOCIAL
+
+X/Twitter: https://x.com/boringmarketer
+LinkedIn: https://www.linkedin.com/in/jadickerson/

@@ -1,0 +1,57 @@
+Feed: Greg Isenberg
+Episode: My Grok Bot finds me Business Ideas 24/7
+Method: description
+Language: en
+Words: 710
+URL: https://www.youtube.com/shorts/J5f6LL-drc0
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Alex Finn joins me to show agentusecases.ai, a directory of AI agent use cases that his GrokBot agent builds, markets, and improves on its own. It made $1,800 last month and grew a newsletter to about 6,000 subscribers, and Alex puts his total time on it at about 25 minutes. He walks through how his agent picked the idea, the daily routines that keep the business running, and how he uses reverse prompting to find the next one. We also talk about stacking three or four micro businesses, why small bets are hard to copy, and why a competitor counts as validation.
+
+Key Points
+
+• Ask your agent which micro business fits your interests, audience, and skills, then let it build and run it.
+• Routines do the ongoing work: health checks, newsletter reviews, daily improvements, and win-back emails.
+• Alex aims for more than half his prompts to be questions, such as "What's the best way to do this?"
+• Build businesses that get better as the models get better.
+• Three or four small winners can pay for the life you want, and each one feeds the next.
+• A competitor shows that people want the thing you're building.
+
+Numbered Section Summaries
+
+1. A Business That Runs Itself 
+
+Every morning, GrokBot scrapes Reddit, Twitter, and other sites for ways people use AI, then posts what it finds to agentusecases.ai with SEO and AEO in place. It also writes and sends a morning newsletter that has grown to about 6,000 subscribers. The site made $1,800 last month from advertisers and sends traffic to Alex's social channels and products. At a conservative $3 per subscriber, I put the newsletter at about $18,000 in value.
+
+2. Assets That Compound 
+
+Alex used the newsletter to push a Black Friday sale, and one of his digital products did about $30K over two days. He sees each small bet as building on the others. I see urgency here, given how uncertain the next two to five years look for jobs.
+
+3. Build Where Smarter Models Help 
+
+Alex asks whether a better model will help or hurt a business. Better photo editing in the big apps wiped out most AI photo editing wrappers, while a better Grok model makes his agent better at SEO, AEO, and site improvements. I add first-mover advantage and trend jacking, like the GTA 6 directory my friend Ras Mic made that got thousands of views. Alex adds that building around your own interests makes the business easier to maintain and gives it your taste.
+
+4. Reverse Prompting and Routines 
+
+Alex lists his interests and asks a model for the most ambitious idea he can go after, which he did with Gemini Neon a few days before we recorded. He suggests giving your agent everything about yourself, plus a link to this video, and asking what autonomous business you can build. His routines work like cron jobs: a morning health check removes spam, a pre-send review checks the newsletter for slop, a daily improvement pass reads the analytics, and a win-back email goes out about every two weeks to subscribers who stopped opening.
+
+5. Small Bets, Moats, and Competitors 
+
+A 22- or 23-year-old McDonald's worker DM'd me about putting his savings into a rental property, and I told him to build a few tiny automated businesses first, at about $200 a month in token costs. Alex says big venture-backed SaaS attracts copycats, while singles and doubles like agentusecases.ai stay under the radar. I mention Andrew Wilkinson's framework of a loyal, stable base, self-sufficiency, and a strong moat, and I care less about the moat for a tiny business, since a directory can lead to tools and then a paid community. Alex's brother stopped building a travel app when he saw a similar one on Instagram, and Alex sees that as validation and points to private communities as a way to use network effects.
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/
+
+FIND ALEX ON SOCIAL
+
+Youtube: https://www.youtube.com/@AlexFinnOfficial/videos
+X/Twitter: https://x.com/AlexFinnX

@@ -1,0 +1,98 @@
+Feed: mreflow
+Episode: AI News: We Got A Flood of New AI This Week!
+Method: description
+Language: en
+Words: 333
+URL: https://www.youtube.com/watch?v=shv234jzvXY
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Here's the AI News you probably missed this week. Sign up and get free credits to try @GensparkProduct Media Studio here: https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05
+
+Discover More:
+🛠️ Explore AI Tools & News: https://futuretools.io/
+📰 Weekly Newsletter: https://futuretools.io/newsletter
+
+Socials:
+❌ Twiter/X: https://x.com/mreflow
+🖼️ Instagram: https://instagram.com/mr.eflow
+🧵 Threads: https://www.threads.net/@mr.eflow
+🟦 LinkedIn: https://www.linkedin.com/in/matt-wolfe-30841712/
+👍 Facebook: https://www.facebook.com/mattrwolfe
+
+Resources From Today's Video:
+GPT-6.3 Astra: https://openai.com/index/introducing-gpt-6-3-astra/
+Astra Deep Dive: https://www.youtube.com/watch?v=SNiOGPa752Q
+OpenAI Skydive: https://openai.com/index/meet-skydive/
+Skydive Deep Dive: https://www.youtube.com/watch?v=LMPo_oh-T1U
+Wednesday Livestream: https://www.youtube.com/watch?v=QOscc5DLlRQ
+Gemini for Mac: https://gemini.google/release-notes/?tp=1
+Akira’s Demo: https://x.com/akira_papa_IT/status/2133120886756782424
+Gemini Live Duplex: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+Google AI Studio: https://aistudio.google.com/live?model=gemini-live-duplex-1
+Scoble’s Post: https://x.com/Scobleizer/status/2133316381399732294
+GPT-Live-1.2: https://openai.com/index/introducing-gpt-live-1-2/
+Gemini Live Tasks: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/
+Google’s Receipt Demo: https://www.youtube.com/watch?v=jrb1LY0w0pY
+Gemini Agent: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/
+Gemini Helium: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/
+Artificial Analysis: https://artificialanalysis.ai/
+Genspark Media Studio: https://www.genspark.ai/?utm_source=yt&utm_campaign=mattwolfe05
+Meta Muse 2: https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/
+Rugby Interview: https://x.com/gokayfem/status/2133376479631143158
+Dog Video: https://x.com/venturetwins/status/2133637348395266115
+VoxelPlot Basketball: https://x.com/voxelplot/status/2133338691842326950
+CENSUS: https://x.com/TheoMediaAI/status/2133323165887566283
+Tailed: https://x.com/Uncanny_Harry/status/2133329668854231265
+Text-to-Video Rankings: https://arena.ai/leaderboard/video/text-to-video
+Image-to-Video Rankings: https://arena.ai/leaderboard/video/image-to-video
+Muse API Pricing: https://dev.meta.ai/docs/pricing-rate-limits
+Claude Quick Write: https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop
+Claude Live Translation: https://x.com/claudeai/status/2133624242889687348
+Claude Widgets: https://claude.com/resources/articles/make-widgets
+Claude Plugins: https://claude.com/resources/articles/connect-plugins-with-claude-account
+ChatGPT Update: https://x.com/ChatGPT/status/2132537083780825269
+Siri AI: https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/
+Mistral 5: https://mistral.ai/news/mistral-5/
+DeepSeek V4.1 Flash: https://api-docs.deepseek.com/news/news261214/
+Adobe AI Toggle: https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai
+Immersive Audio Overviews: https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/
+Lyria 4: https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/
+Flow Agent: https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+Google Vids: https://vids.new/
+openpilot 1.0: https://blog.comma.ai/openpilot1.0/
+
+Let’s work together!
+- Brand, sponsorship & business inquiries: business@mattwolfe.com
+
+#Genspark #GensparkMediaStudio #AIShortFilm
+#AINews #AITools #ArtificialIntelligence
+
+Time Stamps:
+0:00 Intro
+0:33 GPT-6.3 Astra
+1:38 OpenAI Skydive on Mac
+3:14 Gemini’s Free Computer Use on Mac
+4:57 Gemini Live 1 and Live Duplex 1
+8:17 OpenAI GPT-Live-1.2
+9:13 Gemini Live Keeps Working After You Hang Up
+10:11 Google’s Proactive Gemini Agent
+10:37 Gemini Helium
+11:33 Genspark Media Studio
+13:03 Meta Muse Video 
+19:01 Claude Quick Write
+21:11 Claude Live Translation
+21:42 Claude Home Screen Widgets
+22:34 Sign In With Claude
+22:52 ChatGPT Combines Chat and Work
+23:16 Siri AI in 27.3
+23:32 Mistral 5 Nano and Flash
+23:55 DeepSeek V4.1 Flash
+24:13 Turning Off Generative AI in Adobe Apps
+24:27 Gemini Notebook Immersive Audio Overviews
+25:06 Lyria 4 in Flow Music
+25:28 Google Flow’s Video Agent
+25:50 Free Google Vids Generations
+26:04 openpilot 1.0
+26:47 Final Thoughts

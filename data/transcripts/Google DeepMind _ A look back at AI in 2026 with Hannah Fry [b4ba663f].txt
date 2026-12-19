@@ -1,0 +1,45 @@
+Feed: Google DeepMind
+Episode: A look back at AI in 2026 with Hannah Fry
+Method: description
+Language: en
+Words: 299
+URL: https://www.youtube.com/watch?v=l3FJZzTTXl0
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+That’s a wrap! 2026 has been a landmark year for AI research—from understanding the human brain and forecasting extreme weather to exploring how models reason and what a post-AGI world may look like. In this special year-in-review episode of Google DeepMind: The Podcast, Professor Hannah Fry revisits standout moments and conversations across Google DeepMind to look back at how AI and science have reshaped what’s possible.
+
+In this episode, Hannah revisits conversations with:
+• Koray Kavukcuoglu on recursive self-improvement, agentic research loops, and building the next generation of Gemini
+• Neel Nanda on reading a model's chain of thought—and why that visibility may be fragile in future systems
+• Zoubin Ghahramani on continual learning and the concept of uncertainty
+• Kim Stachenfeld and Maria Eckstein on neuroscience and whether an algorithm can usefully describe the human brain
+• Alex Imas on scarcity, economic growth, and what the future of human work looks like
+• Jeremy Ratcliff and Pushmeet Kohli on SynthID watermarking, detection limits, and spotting AI-generated content
+• Peter Battaglia on WeatherNext 3 and reshaping global weather forecasting end to end
+• Žiga Avsec and Adam Gayoso on AlphaGenome 2, virtual cells, and why biology may prove even harder than AGI
+
+Chapters
+
+00:00 Introduction
+00:55 Recursive self-improvement (Koray Kavukcuoglu)
+04:11 Agent systems (Nenad Tomašev)
+07:20 Interpretability (Neel Nanda)
+10:52 Uncertainty (Zoubin Ghahramani)
+14:07 Neuroscience (Kim Stachenfeld & Maria Eckstein)
+17:10 Post AGI economics (Alex Imas)
+20:17 SynthID (Pushmeet Kohli & Jeremy Ratcliff)
+23:04 WeatherNext (Peter Battaglia)
+25:47 AlphaGenome (Žiga Avsec & Adam Gayoso)
+28:58 Wrap-up
+
+Want more? Check out our archive of over 50 episodes on the Google DeepMind: The Podcast playlist: https://www.youtube.com/playlist?list=PLqYmG7hTraZBiUr6_Qf8YTS2Oqy3OGZEj 
+
+See you next year!
+___
+
+Subscribe to our channel https://www.youtube.com/@googledeepmind
+Find us on X https://twitter.com/GoogleDeepMind
+Follow us on Instagram https://instagram.com/googledeepmind
+Add us on LinkedIn: https://www.linkedin.com/company/deepmind/

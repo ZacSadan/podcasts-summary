@@ -1,0 +1,38 @@
+Feed: DARPAtv
+Episode: DLC-2: Lessons Learned and Updates
+Method: description
+Language: en
+Words: 309
+URL: https://www.youtube.com/watch?v=hxY8oyD4RKY
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+00:00 Introduction & DLC-2 Transition
+01:03 Program Management Update: Introducing Dr. Shawn Naigle
+03:10 Retrospective: DLC-1 Feedback & Lessons Learned
+04:09 The Vision & Strategic Goals for DLC-2
+07:58 Dedicated Test Sites & On-Site Flight Support
+09:28 Optimizing Flight Flow & Air Traffic Rules
+11:49 Flight Integration Strategy: Fly-Fix-Fly
+12:51 FAA Exemptions & Weight Limit Guidelines
+14:28 Technical Operations: Controls, Checklists & Flight Runs
+17:05 Team Formulation & Collaboration Rules
+17:59 Automation, Simulation & Innovative Flight Designs
+21:18 Ecosystem Expansion, $13M Prize Pool & Next Steps
+
+DARPA is offering $13 million to innovators who can break the limits of vertical flight. The second DARPA Lift Challenge (DLC-2) doubles the previous prize pool to accelerate a new class of ultra-efficient vertical takeoff and landing aircraft.
+
+Whether helicopters or drones, vertical-lift aircraft typically can carry as much as they weigh, i.e., a payload-to-weight ratio of 1:1. That means as payload requirements increase, so too does weight, creating a linear correlation to the cost to build and operate the aircraft. This low payload-to-weight ratio has limited widespread use of vertical lift to niche or well-funded applications.
+
+DLC-1 Program Manager Phillip “Donna” Smith is passing the torch to new DARPA program manager Shawn Naigle, who will take over DLC-2 management when Smith ends his tour at DARPA.
+
+In a candid conversation, Smith and Naigle reflect on DLC-1 and how lessons learned from that competition will influence DLC-2. 
+
+Who Can Compete:
+The competition is open to all teams who apply and meet the eligibility requirements
+Apply if you are a U.S. citizen or U.S. permanent resident representing only U.S. entities, or a U.S. government employee (civilian or military)
+Non-U.S. individuals and organizations may join as team members but must have a U.S. citizen or permanent resident as the applicant and team representative
+Review the complete eligibility requirements on our Rules page before applying
+
+https://www.darpa.mil/research/challenges/lift/dlc-2?utm_source=youtube&utm_medium=social&utm_campaign=dlc2&utm_term=dec-2026&utm_content=2pms

@@ -1,0 +1,13 @@
+Feed: Check Point
+Episode: Post-Quantum TLS with HTTPS Inspection on Check Point (Part 3)
+Method: description
+Language: en
+Words: 64
+URL: https://www.youtube.com/watch?v=hdM97uQB91o
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Attackers can record encrypted traffic today and decrypt it later. With HTTPS Inspection, your users' web traffic can be post-quantum too. Each inspected connection has two interfaces, from the user to the gateway and from the gateway to the server, and the gateway negotiates each one separately.
+
+You get three best practices to guide you through this first step in future-proofing your network's security.

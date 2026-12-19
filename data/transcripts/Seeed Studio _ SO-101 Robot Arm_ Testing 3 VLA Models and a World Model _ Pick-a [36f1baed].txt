@@ -1,0 +1,40 @@
+Feed: Seeed Studio
+Episode: SO-101 Robot Arm: Testing 3 VLA Models and a World Model | Pick-and-Place
+Method: description
+Language: en
+Words: 146
+URL: https://www.youtube.com/watch?v=EqwGQjCfWFw
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Four models. One practical test. Your turn to reproduce it.
+
+How do different robot learning models perform the same manipulation task on SO-101?
+
+Our robotics team explores four models in this video:
+
+• SmolVLA (450M)
+• π0.5
+• NVIDIA Isaac GR00T N1.7
+• NVIDIA Cosmos 3 Edge
+
+We introduce their model designs and compare their execution of the same test tube pick-and-place task, including placement, release and gripper withdrawal.
+
+All four runs use asynchronous inference, with Cosmos 3 Edge running remotely.
+
+Our single-arm and bimanual datasets and four model checkpoints are available on Hugging Face. Download them, experiment with your own SO-101, and share what you learn with the community.
+
+📖 SO-101 LeRobot Guide – hardware setup, data collection, model training and deployment:
+https://wiki.seeedstudio.com/lerobot_so100m_new/
+
+📂 Datasets and model checkpoints:
+https://huggingface.co/qixunxiehuangbao
+
+🦾 SO-101 Sim-to-Real Learning Kit:
+https://www.seeedstudio.com/SO-101-Sim-to-Real-Learning-Kit.html
+
+Join our developer community:
+https://discord.com/invite/QqMgVwHT3X
+
+#PhysicalAI #RobotLearning #LeRobot #SO101 #Robotics

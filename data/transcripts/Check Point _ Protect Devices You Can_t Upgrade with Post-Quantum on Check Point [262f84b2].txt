@@ -1,0 +1,13 @@
+Feed: Check Point
+Episode: Protect Devices You Can't Upgrade with Post-Quantum on Check Point (Part 4)
+Method: description
+Language: en
+Words: 77
+URL: https://www.youtube.com/watch?v=ZAME-lDxalE
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Many clients cannot support PQC readily: IoT devices, medical devices, point-of-sale terminals and ATMs. In this video, you learn how your Security Gateway protects their connections for them. With HTTPS Inspection, the gateway negotiates with the server on the device's behalf, so the interface that crosses the internet is post-quantum, while the device keeps its classical TLS inside your network.
+
+You get four best practices to guide you through this first step in future-proofing your network's security.
