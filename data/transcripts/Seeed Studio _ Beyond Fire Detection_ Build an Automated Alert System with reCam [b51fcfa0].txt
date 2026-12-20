@@ -1,0 +1,33 @@
+Feed: Seeed Studio
+Episode: Beyond Fire Detection: Build an Automated Alert System with reCamera Pro
+Method: description
+Language: en
+Words: 159
+URL: https://www.youtube.com/watch?v=dv_DDXu4lPs
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+What if your camera could detect, alert, record, and report — automatically?
+
+In this demo, we show how reCamera Pro turns visual fire detection into an automated event workflow, using a custom AI model running directly on the camera.
+
+What you'll see:
+• On-device AI fire detection with a custom model
+• GPIO integration with a relay module and an external alarm light
+• Automatic event recording for visual verification
+• Event reporting to OpenRemote and ThingsBoard
+• Camera location, detection confidence, timestamps, and automatic event status updates in OpenRemote
+The setup can also be extended with compatible smoke detectors, combining visual AI with external sensor inputs.
+
+Instead of simply displaying detection results, reCamera Pro enables developers and system integrators to connect visual AI with external devices and existing management systems.
+
+Build your own AI vision applications with reCamera Pro.
+
+Device info:
+🔗 reCamera Pro:https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&utm_medium=social&utm_campaign=fire%20detection
+
+💬 Contact Us:
+techsupport@seeed.io
+
+#reCameraPro #FireDetection #OpenRemote #ThingsBoard #IoT #theGotoAIcameraforYOLOattheedge #Solution #Seeed #SeeedStudio #HowToBuildAnAICamera
