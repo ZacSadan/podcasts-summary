@@ -76,14 +76,6 @@ def md_to_html(text: str) -> str:
     return rendered.replace("**", "")  # unmatched bold markers left by the model
 
 
-def _description_to_html(raw: str) -> str:
-    """Feed descriptions are HTML or plain text; reduce both to text paragraphs."""
-    text = re.sub(r"(?i)<br\s*/?>|</(?:p|div|li|h\d)>", "\n", raw)
-    text = html.unescape(re.sub(r"<[^>]+>", " ", text))
-    paragraphs = (re.sub(r"\s+", " ", line).strip() for line in text.split("\n"))
-    return "".join(f'<p dir="auto">{html.escape(p)}</p>' for p in paragraphs if p)
-
-
 # ── Feed ──────────────────────────────────────────────────────────────────────
 
 def item_html(rec: dict) -> str:
@@ -97,10 +89,8 @@ def item_html(rec: dict) -> str:
         parts.append(f'<p><a href="{html.escape(rec["url"])}">קישור לפרק</a></p>')
     if rec.get("hebrew"):
         parts.append(f'<h2>סיכום</h2>{md_to_html(rec["hebrew"])}')
-    if rec.get("english"):
+    elif rec.get("english"):  # only when no Hebrew summary could be produced
         parts.append(f'<div dir="ltr"><h2>English summary</h2>{md_to_html(rec["english"])}</div>')
-    if rec.get("description"):
-        parts.append(f'<h2>תיאור מקורי</h2>{_description_to_html(rec["description"])}')
     links = [(url, title) for url, title in rec.get("links", []) if _is_web_url(url)]
     if links:
         parts.append("<h2>קישורים</h2><ul>" + "".join(
