@@ -87,6 +87,26 @@ class NotYetLiveError(Exception):
     this as a permanent transcript failure."""
 
 
+# Messages from YouTube (via yt-dlp, pytubefix and youtube-transcript-api) when
+# it refuses the CI runner's IP rather than reporting a problem with the video.
+_YOUTUBE_BLOCKED_MARKERS = (
+    "not a bot",
+    "detected as a bot",
+    "blocking requests from your ip",
+)
+
+
+def _is_youtube_blocked_error(text: str) -> bool:
+    low = text.lower()
+    return any(marker in low for marker in _YOUTUBE_BLOCKED_MARKERS)
+
+
+class YouTubeBlockedError(Exception):
+    """Raised when YouTube refused our requests (bot detection / IP block), so
+    whether the video has a usable transcript is unknown. A later run gets a
+    different runner IP, so callers should retry a limited number of times."""
+
+
 def strip_html(html: str) -> str:
     soup = BeautifulSoup(html, "lxml")
     return soup.get_text(separator=" ", strip=True)
@@ -199,6 +219,8 @@ def _lang_priority(language: str) -> list:
 
 
 def try_youtube_captions(video_id: str, language: str) -> Optional[TranscriptResult]:
+    blocked = False
+
     # Strategy A: youtube-transcript-api (no download needed)
     try:
         from youtube_transcript_api import YouTubeTranscriptApi
@@ -219,6 +241,7 @@ def try_youtube_captions(video_id: str, language: str) -> Optional[TranscriptRes
     except Exception as e:
         if _is_not_yet_live_error(str(e)):
             raise NotYetLiveError(str(e)) from e
+        blocked = blocked or _is_youtube_blocked_error(str(e))
         logger.warning(f"youtube-transcript-api failed for {video_id}: {e}")
 
     # Strategy B: yt-dlp --write-auto-sub fallback
@@ -248,8 +271,11 @@ def try_youtube_captions(video_id: str, language: str) -> Optional[TranscriptRes
     except Exception as e:
         if _is_not_yet_live_error(str(e)):
             raise NotYetLiveError(str(e)) from e
+        blocked = blocked or _is_youtube_blocked_error(str(e))
         logger.debug(f"yt-dlp captions failed for {video_id}: {e}")
 
+    if blocked:
+        raise YouTubeBlockedError(f"YouTube blocked caption requests for {video_id}")
     return None
 
 
@@ -327,7 +353,8 @@ def _download_audio(url: str, out_tmpl: str, tmpdir: str) -> None:
     """Download audio with three fallbacks. Raises if all methods fail.
 
     Raises NotYetLiveError instead if every attempt failed because the video
-    is a premiere/scheduled stream that hasn't started broadcasting yet."""
+    is a premiere/scheduled stream that hasn't started broadcasting yet, or
+    YouTubeBlockedError if YouTube refused the request as coming from a bot."""
     import yt_dlp
 
     base_opts = {
@@ -337,6 +364,7 @@ def _download_audio(url: str, out_tmpl: str, tmpdir: str) -> None:
         "no_warnings": True,
     }
     not_yet_live = False
+    blocked = False
 
     # Attempt 1: yt-dlp default
     try:
@@ -345,6 +373,7 @@ def _download_audio(url: str, out_tmpl: str, tmpdir: str) -> None:
         return
     except Exception as e:
         not_yet_live = not_yet_live or _is_not_yet_live_error(str(e))
+        blocked = blocked or _is_youtube_blocked_error(str(e))
         logger.warning(f"yt-dlp default failed: {e}")
 
     # Attempt 2: yt-dlp with iOS player client (bypasses YouTube bot check)
@@ -355,6 +384,7 @@ def _download_audio(url: str, out_tmpl: str, tmpdir: str) -> None:
         return
     except Exception as e:
         not_yet_live = not_yet_live or _is_not_yet_live_error(str(e))
+        blocked = blocked or _is_youtube_blocked_error(str(e))
         logger.warning(f"yt-dlp ios client failed: {e}")
 
     # Attempt 3: pytubefix
@@ -368,10 +398,13 @@ def _download_audio(url: str, out_tmpl: str, tmpdir: str) -> None:
         return
     except Exception as e:
         not_yet_live = not_yet_live or _is_not_yet_live_error(str(e))
+        blocked = blocked or _is_youtube_blocked_error(str(e))
         logger.warning(f"pytubefix failed: {e}")
 
     if not_yet_live:
         raise NotYetLiveError(f"video not yet live: {url}")
+    if blocked:
+        raise YouTubeBlockedError(f"YouTube blocked audio download for {url}")
     raise RuntimeError(f"all audio download methods failed for {url}")
 
 
@@ -393,7 +426,7 @@ def try_whisper(episode, model_size: str = "small") -> Optional[TranscriptResult
 
         try:
             _download_audio(url, out_tmpl, tmpdir)
-        except NotYetLiveError:
+        except (NotYetLiveError, YouTubeBlockedError):
             raise
         except Exception as e:
             logger.error(f"Audio download failed: {e}")
@@ -482,11 +515,13 @@ def get_transcript(episode, settings: dict, whisper_count: int = 0,
     Raises NotYetLiveError instead if the only failures seen were YouTube
     reporting the video as a premiere/scheduled stream that hasn't started
     broadcasting yet — a transient state the caller should retry later rather
-    than treating as a permanent transcript failure."""
+    than treating as a permanent transcript failure. Likewise raises
+    YouTubeBlockedError if nothing was found and YouTube refused our requests."""
     attempted: List[str] = []
     page_text: Optional[str] = None
     page_fetched = False
     not_yet_live = False
+    blocked = False
 
     def _get_page_text() -> Optional[str]:
         nonlocal page_text, page_fetched
@@ -500,11 +535,14 @@ def get_transcript(episode, settings: dict, whisper_count: int = 0,
         return result
 
     def _try_youtube_captions_safe(video_id, language):
-        nonlocal not_yet_live
+        nonlocal not_yet_live, blocked
         try:
             return try_youtube_captions(video_id, language)
         except NotYetLiveError:
             not_yet_live = True
+            return None
+        except YouTubeBlockedError:
+            blocked = True
             return None
 
     if transcripts_dir:
@@ -574,6 +612,10 @@ def get_transcript(episode, settings: dict, whisper_count: int = 0,
             except NotYetLiveError:
                 not_yet_live = True
                 result = None
+            except YouTubeBlockedError as e:
+                logger.error(f"  {e}")
+                blocked = True
+                result = None
             if result:
                 logger.info(f"  Transcript via whisper ({result.word_count} words)")
                 attempted.pop()  # succeeded
@@ -609,5 +651,7 @@ def get_transcript(episode, settings: dict, whisper_count: int = 0,
 
     if not_yet_live:
         raise NotYetLiveError(f"{episode.title!r} not yet live — no transcript available yet")
+    if blocked:
+        raise YouTubeBlockedError(f"{episode.title!r}: YouTube blocked every request")
 
     return None

@@ -399,6 +399,8 @@ The pipeline keeps its state in the repo — no database required:
 
 All of these are committed back to `master` by the workflow after every run, so state survives across cron invocations.
 
+If YouTube blocks the runner (bot detection) and no other transcript source works, the video is not marked as seen: `seen.json` counts the blocked attempts under `pending_blocked`, and the video is retried on up to 3 later runs (`BLOCKED_MAX_RETRIES` in `main.py`) before being given up on.
+
 To reprocess an episode, delete its entry from `seen.json` and its file from `data/transcripts/`.
 
 ### A note on long runs and commit conflicts

@@ -54,6 +54,10 @@ PENDING_RETRY_MAX_HOURS = 48
 WEAK_TRANSCRIPT_METHODS = {"description", "page_content"}
 WEAK_RETRY_MAX_HOURS = 12
 
+# When YouTube blocks the runner (bot detection) and no transcript could be found
+# any other way, retry on this many later runs before giving up on the video.
+BLOCKED_MAX_RETRIES = 3
+
 
 # ── Shabbat guard ─────────────────────────────────────────────────────────────
 
@@ -85,8 +89,9 @@ def load_seen() -> dict:
             data = json.load(f)
             data.setdefault("pending", {})
             data.setdefault("pending_weak", {})
+            data.setdefault("pending_blocked", {})
             return data
-    return {"version": 1, "entries": {}, "pending": {}, "pending_weak": {}}
+    return {"version": 1, "entries": {}, "pending": {}, "pending_weak": {}, "pending_blocked": {}}
 
 
 def save_seen(seen: dict):
@@ -103,6 +108,7 @@ def mark_seen(seen: dict, episode_id: str):
     seen["entries"][episode_id] = datetime.now(timezone.utc).isoformat()
     seen["pending"].pop(episode_id, None)
     seen["pending_weak"].pop(episode_id, None)
+    seen["pending_blocked"].pop(episode_id, None)
 
 
 def is_seen(seen: dict, episode_id: str) -> bool:
@@ -139,6 +145,15 @@ def mark_pending_weak_retry(seen: dict, episode_id: str) -> bool:
     Returns True if it should still be retried, False if the retry window has
     expired and it should now be summarized/sent with what we have."""
     return _mark_pending_retry(seen["pending_weak"], episode_id, WEAK_RETRY_MAX_HOURS)
+
+
+def mark_pending_blocked_retry(seen: dict, episode_id: str) -> bool:
+    """Count a run in which YouTube blocked every attempt at episode_id. Returns
+    True if it should be retried on a later run, False once the first attempt
+    and BLOCKED_MAX_RETRIES retries have all been blocked."""
+    failures = seen["pending_blocked"].get(episode_id, 0) + 1
+    seen["pending_blocked"][episode_id] = failures
+    return failures <= BLOCKED_MAX_RETRIES
 
 
 def _rebase_in_progress(run) -> bool:
@@ -516,7 +531,7 @@ def main():
         logger.info("No new episodes to process.")
         return
 
-    from src.transcript import get_transcript, NotYetLiveError
+    from src.transcript import get_transcript, NotYetLiveError, YouTubeBlockedError
     from src.summarize import summarize_episode
 
     max_whisper = settings.get("max_whisper_per_run", 1)
@@ -549,6 +564,17 @@ def main():
                     break
                 continue
             logger.warning("  Video still not live after retry window — giving up, marking seen")
+            transcript = None
+        except YouTubeBlockedError:
+            if not args.test and mark_pending_blocked_retry(seen, episode.id):
+                logger.warning(f"  Blocked by YouTube — will retry on a later run "
+                               f"(retry {seen['pending_blocked'][episode.id]}/{BLOCKED_MAX_RETRIES})")
+                save_seen(seen)
+                if not commit_and_push_seen(episode.id):
+                    logger.error("  Could not persist pending-retry mark — stopping run")
+                    break
+                continue
+            logger.warning("  Still blocked by YouTube after all retries — giving up, marking seen")
             transcript = None
 
         if transcript is None:
