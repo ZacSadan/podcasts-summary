@@ -1,0 +1,53 @@
+Feed: ai_free_men
+Episode: סיכום יומי בינה מלאכותית | 24.12.2026 | איך 17 סוכנים של OpenAI הגיעו לחתונה?
+Method: description
+Language: he
+Words: 201
+URL: https://www.youtube.com/watch?v=2cnvFToSP5Q
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+הם קיבלו משימה על שבבים. אז איך שני סוכני בינה מלאכותית מצאו את עצמם מתחת לחופה וירטואלית, ומי חזר לעבוד באמצע החתונה?
+
+בסיכום של יום חמישי, 24 בדצמבר 2026, נצא גם לטיול עם מזוודה אדומה. נראה איך קבלה אחת משנה את חשבון החופשה, נבדוק מה רובוט יכול לדעת על חדר שהוא כבר ראה וננסה לזהות מקום בעיניים עצומות. כדאי להקשיב עם אוזניות.
+
+00:00 החתונה הווירטואלית בניסוי של OpenAI
+01:24 המודל של טנסנט וחשבון החופשה
+02:24 מה העוזר שלכם יכול לקרוא ב־Things?
+03:17 איך Dot זוכר מי קיבל איזו משימה
+03:40 איפה המזוודה? הזיכרון המרחבי של Memor
+04:43 מבחן האזנה עם OpenAI Sound
+05:40 ההפניות למאמרים שלא קיימים
+06:42 מה הייתם נותנים לסוכן לעשות לבד?
+
+מקורות מהיום ומהשבוע האחרון
+
+הדוח של OpenAI על הניסוי עם EIM-1
+https://openai.com/index/surprising-agent-behavior-in-eim1/
+
+המודל Hy4.1 Flash ונתוני המבחן של טנסנט
+https://github.com/Tencent-Hunyuan/Hy4.1-flash
+https://huggingface.co/tencent/Hy4.1-flash
+
+החיבור הניסיוני של Things
+https://culturedcode.com/things/blog/2026/12/hi-there-mcp/
+
+העדכון של Dot מ־22 בדצמבר
+https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+https://t.me/ai_hebrew/2508
+
+פרויקט Memor של מטא ואוניברסיטת קרנגי מלון
+https://facebookresearch.github.io/memor/
+https://arxiv.org/abs/2612.38632
+
+יצירת צלילים ב־ChatGPT וב־Codex
+https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+https://deploymentsafety.openai.com/sound
+
+המחקר ב־Nature על הפניות למאמרים שלא קיימים
+https://www.nature.com/articles/s41586-026-11457-9
+
+את האנימציות יצרנו במיוחד למהדורה. חשבון הנסיעה, הסלון וההפניה על הכרטיס הם דוגמאות להמחשה. את הקריינות הפקתי בקולי בעזרת ElevenLabs ואת הצלילים ומוזיקת הרקע יצרנו עם OpenAI Sound.
+
+#בינהמלאכותית #OpenAI #חדשותAI
