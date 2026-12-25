@@ -1,0 +1,55 @@
+{
+  "id": "yt:video:2cnvFToSP5Q",
+  "feed_name": "ai_free_men",
+  "feed_type": "youtube_rss",
+  "title": "סיכום יומי בינה מלאכותית | 24.12.2026 | איך 17 סוכנים של OpenAI הגיעו לחתונה?",
+  "author": "AI בעברית",
+  "url": "https://www.youtube.com/watch?v=2cnvFToSP5Q",
+  "published": "2026-12-24T22:41:09+00:00",
+  "generated": "2026-12-25T17:24:20.565506+00:00",
+  "hebrew": "**נושאי הדיון המרכזיים**\n\n*   ניסוי של OpenAI שבו 17 סוכנים מצאו את עצמם בחתונה וירטואלית, כולל שאלה מי חזר לעבוד באמצע האירוע.\n*   בחינת השפעת קבלה אחת על חשבון החופשה והיכולת של רובוט להסיק מסקנות מחדר שראה כבר.\n*   הצגת מחקרים בנוגע לזיכרון המרחבי באמצעות Memor, פרויקט משותף בין Meta ואוניברסיטת קרנגי מלון.\n*   סקירת מבחן האזנה עם OpenAI Sound והתייחסות למאמרים שאינם קיימים במחקר ב-Nature.\n\n**מקורות ועדכונים טכנולוגיים**\n\n*   הדוח של OpenAI על הניסוי EIM-1 זמין בכתובת https://openai.com/index/surprising-agent-behavior-in-eim1/.\n*   מוצגים נתוני מבחן של Tencent עבור המודל Hy4.1 Flash, עם קישורים ל-github ו-huggingface.co.\n*   הוצג חיבור ניסיוני של Things בכתובת https://culturedcode.com/things/blog/2026/12/hi-there-mcp/.\n*   עדכון Dot מיום 22 בדצמבר נמצא בקישור help.openai.com וכן בלינק Telegram.\n\n**יכולות AI מתקדמות**\n\n*   נדונה יצירת צלילים באמצעות ChatGPT וב-Codex, עם הפניות לכתובת deploymentsafety.openai.com/sound.\n*   הדגמה של יכולת יצירת קול בקריאה באמצעות ElevenLabs והפקת מוזיקת רקע וצלילים עם OpenAI Sound.",
+  "english": "",
+  "description": "הם קיבלו משימה על שבבים. אז איך שני סוכני בינה מלאכותית מצאו את עצמם מתחת לחופה וירטואלית, ומי חזר לעבוד באמצע החתונה?\n\nבסיכום של יום חמישי, 24 בדצמבר 2026, נצא גם לטיול עם מזוודה אדומה. נראה איך קבלה אחת משנה את חשבון החופשה, נבדוק מה רובוט יכול לדעת על חדר שהוא כבר ראה וננסה לזהות מקום בעיניים עצומות. כדאי להקשיב עם אוזניות.\n\n00:00 החתונה הווירטואלית בניסוי של OpenAI\n01:24 המודל של טנסנט וחשבון החופשה\n02:24 מה העוזר שלכם יכול לקרוא ב־Things?\n03:17 איך Dot זוכר מי קיבל איזו משימה\n03:40 איפה המזוודה? הזיכרון המרחבי של Memor\n04:43 מבחן האזנה עם OpenAI Sound\n05:40 ההפניות למאמרים שלא קיימים\n06:42 מה הייתם נותנים לסוכן לעשות לבד?\n\nמקורות מהיום ומהשבוע האחרון\n\nהדוח של OpenAI על הניסוי עם EIM-1\nhttps://openai.com/index/surprising-agent-behavior-in-eim1/\n\nהמודל Hy4.1 Flash ונתוני המבחן של טנסנט\nhttps://github.com/Tencent-Hunyuan/Hy4.1-flash\nhttps://huggingface.co/tencent/Hy4.1-flash\n\nהחיבור הניסיוני של Things\nhttps://culturedcode.com/things/blog/2026/12/hi-there-mcp/\n\nהעדכון של Dot מ־22 בדצמבר\nhttps://help.openai.com/en/articles/6825453-chatgpt-release-notes\nhttps://t.me/ai_hebrew/2508\n\nפרויקט Memor של מטא ואוניברסיטת קרנגי מלון\nhttps://facebookresearch.github.io/memor/\nhttps://arxiv.org/abs/2612.38632\n\nיצירת צלילים ב־ChatGPT וב־Codex\nhttps://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex\nhttps://deploymentsafety.openai.com/sound\n\nהמחקר ב־Nature על הפניות למאמרים שלא קיימים\nhttps://www.nature.com/articles/s41586-026-11457-9\n\nאת האנימציות יצרנו במיוחד למהדורה. חשבון הנסיעה, הסלון וההפניה על הכרטיס הם דוגמאות להמחשה. את הקריינות הפקתי בקולי בעזרת ElevenLabs ואת הצלילים ומוזיקת הרקע יצרנו עם OpenAI Sound.\n\n#בינהמלאכותית #OpenAI #חדשותAI",
+  "links": [
+    [
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      ""
+    ],
+    [
+      "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      ""
+    ],
+    [
+      "https://huggingface.co/tencent/Hy4.1-flash",
+      "tencent/Hy4.1-flash · Hugging Face"
+    ],
+    [
+      "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "Hi There MCP - Things Blog - Cultured Code"
+    ],
+    [
+      "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      ""
+    ],
+    [
+      "https://t.me/ai_hebrew/2508",
+      "Telegram: View @ai_hebrew"
+    ],
+    [
+      "https://facebookresearch.github.io/memor/",
+      "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence"
+    ],
+    [
+      "https://arxiv.org/abs/2612.38632",
+      "[2612.38632] Memor: Scaling Flexible Memory Decoding for Spatial Intelligence"
+    ],
+    [
+      "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+      ""
+    ],
+    [
+      "https://deploymentsafety.openai.com/sound",
+      "Sound System Card - OpenAI Deployment Safety Hub"
+    ]
+  ]
+}
