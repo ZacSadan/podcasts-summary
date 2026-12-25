@@ -1,0 +1,71 @@
+{
+  "id": "https://twit.tv/shows/security-now/episodes/1078",
+  "feed_name": "Security Now",
+  "feed_type": "rss",
+  "title": "SN 1078: DigiCert does it right - Hugging Face Under Fire",
+  "author": "TWiT",
+  "url": "https://twit.tv/shows/security-now/episodes/1078",
+  "published": "2026-05-13T02:36:00+00:00",
+  "generated": "2026-05-18T12:42:00+00:00",
+  "hebrew": "**הסבר על פריצת DigiCert: תקרית אבטחת סייבר וחידוש בסטנדרטים של תגובה**\n\n- **מה קרה בפריצה ב-DigiCert?**\n  - באפריל 2026, DigiCert, אחת מרשויות האישורים (CAs) הגדולות והאמינות בעולם, נפלה קורבן למתקפת נוזקה.\n  - התוקפים הצליחו להיכנס לנקודות קצה של תמיכה פנימית באמצעות הונאת הצוות הפנימי ופתיחת קבצים נגועים בפורטל התמיכה של החברה.\n  - כתוצאה מכך, התוקפים השיגו קודים ייחודיים להפעלת תעודות חתימה במידה מורחבת (EV), לפני העברתן ללקוחות לגיטימיים.\n  - סך הכל נגנבו 27 תעודות חתימה ונוצלו לחתימה על נוזקות, ובהן קמפיין \"Zong Stealer\" הקשור לקבוצות פשיעה סיניות.\n  - חשוב לציין: שורשי התעודות (Root Certificates) של DigiCert לא נפגעו, וזיהוי מהיר על ידי חוקרי אבטחה עזר לצמצם את הנזקים.\n\n**איך DigiCert טיפלה בתקרית – מודל שקיפות לתעשייה**\n\n- גישת DigiCert להתמודדות עם האירוע זכתה לשבחים על השקיפות והאחריות:\n  - **זמן תגובה מהיר:** בתוך 24 שעות בלבד מיום גילוי הפריצה, ביטלה החברה את כל התעודות שנפגעו עם תאריך ביטול רטרואקטיבי.\n  - **דו\"ח מפורט:** תיעדו בצורה מפורשת את כל שלבי האירוע: איך קרתה הפריצה, חולשות תשתיתיות ופרוצדורות התורמות שהובילו לה, ואת הפעולות שננקטו בעקבותיה.\n  - **פעולות עיקריות שנקטו בעקבות האירוע:**\n    - חסימת נקודות הקצה שנפגעו.\n    - הסתרת הגישה למידע רגיש בפורטל התמיכה.\n    - שיפור סריקת הנוזקות בכל הערוצים.\n    - סקירת מודלי איומים וניהול הרשאות בארגון.\n\n**Microsoft Defender – איך לא להתמודד עם משבר**\n\n- בעוד ש-DigiCert זכתה לשבחים על תגובתה המהירה והמקצועית, Microsoft Defender, מצד שני, גרם לבעיות בעקבות תגובתו למקרה:\n  - במקום רק לחסום את התעודות שנפגעו, עדכון התוכנה של Microsoft Defender מחק את תעודות השורש של DigiCert מאינסוף התקני Windows.\n  - משתמשים חוו קשיים כמו תוכנות לגיטימיות שסווגו כלא אמינות ואף נאלצו להתקין מחדש את Windows.\n  - בעקבות משוב מאסיבי מהשוק, מיקרוסופט תיקנה את הטעות ושיחזרה את התעודות שנפגעו.\n  - מקרה זה מדגיש את החשיבות של זהירות בעיבוד אוטומטי של פרצות בתשתיות קריטיות.\n\n**למה פריצות לרשויות אישורים מסוכנות כל כך?**\n\n- רשויות האישורים הינן עוגן הביטחון של האינטרנט ומשמשות להבטחת קשר מאובטח בגלישה, הורדות תוכנה ותקשורת מוצפנת.\n- פריצה לעוגן אמון כזה יכולה לגרום לנזק קטסטרופלי לאבטחת המשתמשים ולנוחות הפעלה.\n- אירוע זה מדגיש עוד יותר את הנטייה של פושעי סייבר להפנות את מאמציהם לעבר תשתיות אמון כדי לעקוף מגבלות אבטחה ולהשפיע על משתמשים קצה.\n\n**מסקנות חשובות**\n\n- הפריצה ל-DigiCert אירעה בפורטל תמיכה פנימי והובילה לגניבה ושימוש פסול ב-27 תעודות חתימה.\n- DigiCert ביטלה את כל התעודות שנפגעו תוך 24 שעות, תעדה את המקרה בצורה מלאה ונקטה צעדים חדים לשיפורים פנימיים.\n- לעומת זאת, תגובת Microsoft Defender הייתה רשלנית ומזיקה.\n- האירוע מדגיש את החשיבות של בקרת גישה קפדנית, ניטור רציף ושקיפות בתהליכים.\n\n**סיכום ומסר**\n\n- מתקפות על תשתיות אמון הן אסטרטגיה גוברת של פושעי סייבר.\n- תגובת DigiCert הדגימה איך תגובה מהירה, שקופה, ומבוססת ביסוס טכני יכולה להציל אמון ציבורי ולמנוע נזק רחב.\n- תגובה אוטומטית לא זהירה, כפי שניתן לראות אצל מיקרוסופט, עלולה להפוך משבר לממדים גדולים יותר.\n  \nלמידע נוסף וניתוחי אבטחה: [https://twit.tv/shows/security-now/episodes/1078](https://twit.tv/shows/security-now/episodes/1078)",
+  "english": "**DigiCert Breach Explained**\n\n- In April 2026, DigiCert, a prominent Certificate Authority (CA), suffered a malware attack targeting its internal support portal. The attackers tricked employees into opening infected files, compromising unique codes for Extended Validation (EV) certificates.\n- 27 fraudulent certificates were issued and used for malware distribution (e.g., the \"Zong Stealer\" campaign linked to Chinese cybercrime). DigiCert’s root certificates remained intact due to swift internal monitoring and security researchers' reports.\n- DigiCert’s exceptional incident management included:\n  - Revoking all compromised certificates within 24 hours.\n  - Publishing a comprehensive report outlining the attack, vulnerabilities exploited, and mitigation steps (e.g., endpoint blocking, access controls review, malware scanning enhancements).\n- In contrast, Microsoft Defender exacerbated issues by overly aggressive measures, causing widespread disruption by deleting DigiCert’s root certificates. This resulted in legitimate software being marked untrusted. After feedback, Microsoft corrected the issue.\n\n**Key Takeaways:**\n- Certificate Authority breaches highlight the critical role of secure trust models in web security.\n- DigiCert is praised for its transparent, responsible response, setting a high industry standard.\n- Microsoft’s mismanagement exemplifies risks of automated overreach in responding to root-level trust issues.\n- Businesses should vet vendors based on their incident response frameworks and security transparency.\n\n**Learn more: [https://twit.tv/shows/security-now/episodes/1078](https://twit.tv/shows/security-now/episodes/1078)**",
+  "description": "DigiCert's latest security mishap triggered not just a scramble behind the scenes, but a cascading crisis that briefly wiped trust from millions of Windows systems. Find out how a single support slip, followed by Microsoft's heavy-handed response, left critical infrastructures exposed. The FCC decides router firmware updates are useful. Netgear applies for and gets a full FCC pass. AI uncovers a 21-year old critical FreeBSD RCE. What was behind that Let's Encrypt outage. AI model repositories are overflowing with malware. The CISA 2015 info-sharing act is being renewed. Edge leaves ALL usernam",
+  "links": [
+    [
+      "https://twit.tv/shows/security-now/episodes/1078",
+      ""
+    ],
+    [
+      "https://www.grc.com/sn/SN-1078-Notes.pdf",
+      ""
+    ],
+    [
+      "https://twit.tv/people/steve-gibson",
+      ""
+    ],
+    [
+      "https://twit.tv/people/leo-laporte",
+      ""
+    ],
+    [
+      "https://twit.tv/shows/security-now",
+      ""
+    ],
+    [
+      "https://www.grc.com/feedback.htm",
+      "GRC | 's Visitor & Listener Feedback Page"
+    ],
+    [
+      "https://www.grc.com/securitynow.htm",
+      "GRC | Security Now! Episode Archive"
+    ],
+    [
+      "https://www.grc.com/sr/spinrite.htm",
+      "GRC | Hard drive data recovery software"
+    ],
+    [
+      "https://twit.tv/clubtwit",
+      ""
+    ],
+    [
+      "http://cyberhoot.com/securitynow/",
+      "Security Awareness Training for Security Now Listeners – CyberHoot"
+    ],
+    [
+      "https://www.guardsquare.com/",
+      "Leader In Mobile App Security | Guardsquare"
+    ],
+    [
+      "https://www.doppel.com/",
+      ""
+    ],
+    [
+      "https://www.outsystems.com",
+      "Your AI development platform built for the enterprise | OutSystems"
+    ],
+    [
+      "https://www.threatlocker.com/twit",
+      "ThreatLocker® - TWiT"
+    ]
+  ]
+}
