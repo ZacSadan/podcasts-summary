@@ -1,7 +1,8 @@
 # Podcast & YouTube Summarizer
 
 An automated pipeline that monitors Hebrew and English podcast RSS feeds and YouTube channels, fetches new episodes, extracts transcripts, and generates a detailed Hebrew summary for each. Summarization runs on a local GGUF model (Gemma4-E4B-Instruct) via `llama-cpp-python`, entirely on the GitHub Actions runner — no external paid APIs, no local setup required.
-Results are delivered automatically to a configured Telegram channel.
+Results are delivered automatically to a configured Telegram channel, and the last 100 summaries are published in full as an RSS feed: <https://zacsadan.github.io/podcasts-summary/feed.xml>
+
 ---
 
 ## Table of Contents
@@ -41,10 +42,14 @@ Every hour (GitHub Actions cron)
     ├─ Falls back to BART + Helsinki-NLP if the local LLM fails
     ├─ Format output (Hebrew summary + original description + links)
     ├─ Validate and resolve all links
+    ├─ Store summary in data/summaries/ (newest 100 kept)
     └─ Send to Telegram
         │
         ▼
   git commit & push state back to repo
+        │
+        ▼
+  Build RSS feed and deploy it to GitHub Pages
 ```
 
 The pipeline runs on a free GitHub-hosted Ubuntu runner (2 CPU cores). All state is stored in the repository itself — no database, no external services.
@@ -250,6 +255,10 @@ No API token is required for summarization — Gemma4-E4B and its BART+Helsinki 
 | `TELEGRAM_BOT_TOKEN` | Token for your Telegram bot (from [@BotFather](https://t.me/BotFather)). Optional — if not set, Telegram delivery is silently skipped. |
 | `TELEGRAM_CHAT_ID` | Target channel or chat ID (e.g. `@MyChannel` or a numeric ID). The bot must be added as an **admin** of the channel. |
 
+### RSS Feed (GitHub Pages)
+
+One-time setup: repo → Settings → Pages → Source: **GitHub Actions**. Every pipeline run then ends by deploying the feed. To rebuild it without processing episodes, run the **Publish RSS feed** workflow manually. Test-mode runs do not add to the feed.
+
 ### Workflow Triggers
 
 **Automatic (cron):** Fires every hour at `:00 UTC`. Processes all unseen episodes from the last 7 days.
@@ -295,13 +304,17 @@ podcasts-summary/
 ├── src/
 │   ├── fetcher.py              # RSS/YouTube feed parsing, Episode dataclass
 │   ├── transcript.py           # All transcript extraction methods
-│   └── summarize.py            # Summarization, formatting, link handling
+│   ├── summarize.py            # Summarization, formatting, link handling
+│   ├── summary_store.py        # Saves/loads data/summaries/, prunes to the newest 100
+│   └── build_feed.py           # Builds feed.xml + index.html for GitHub Pages
 ├── data/
 │   ├── seen.json               # Tracks processed episode IDs (max 1000 entries)
+│   ├── summaries/              # Last 100 summaries (one .json per episode), source of the RSS feed
 │   └── transcripts/            # Cached transcript files (one .txt per episode)
 └── .github/
     └── workflows/
-        └── summarize.yml       # GitHub Actions workflow definition
+        ├── summarize.yml       # Main pipeline workflow
+        └── publish-feed.yml    # Builds and deploys the RSS feed to GitHub Pages
 ```
 
 ### Key Files
@@ -377,12 +390,14 @@ Transcript filenames are derived from RSS feed and episode titles. After sanitiz
 
 ## State Management
 
-The pipeline uses two files for state — no database required:
+The pipeline keeps its state in the repo — no database required:
 
 - **`data/seen.json`** — Which episodes have been processed (persisted in git after every run)
 - **`data/transcripts/`** — Full transcript text for each processed episode (persisted in git, used as a cache to avoid re-running Whisper). Files are automatically deleted after 30 days based on their first git commit date.
 
-Both files are committed back to `master` by the workflow after every run, so state survives across cron invocations.
+- **`data/summaries/`** — The newest 100 summaries, one JSON file each, committed together with the episode's seen-mark
+
+All of these are committed back to `master` by the workflow after every run, so state survives across cron invocations.
 
 To reprocess an episode, delete its entry from `seen.json` and its file from `data/transcripts/`.
 

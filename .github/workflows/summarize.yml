@@ -94,6 +94,7 @@ jobs:
           git add data/seen.json
           git add results.txt.md || true
           git add data/transcripts/ || true
+          git add -A data/summaries/ || true
           if git diff --cached --quiet; then
             echo "Nothing to commit"
           else
@@ -115,3 +116,13 @@ jobs:
             fi
             git push origin master
           fi
+
+  publish-feed:
+    needs: run
+    # Even if the run failed partway, the summaries it already pushed get published.
+    if: always()
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publish-feed.yml

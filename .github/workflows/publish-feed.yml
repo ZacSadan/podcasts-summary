@@ -1,0 +1,49 @@
+name: Publish RSS feed
+
+# Called at the end of every "Podcast Summary" run; can also be run by hand to
+# rebuild the site without processing any episodes.
+on:
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # The caller's SHA predates the summaries it just pushed, so take the branch tip.
+      - uses: actions/checkout@v6
+        with:
+          ref: master
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - uses: actions/configure-pages@v6
+        id: pages
+
+      - name: Build feed
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          pip install --quiet markdown==3.10.3
+          python src/build_feed.py _site
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+      - uses: actions/deploy-pages@v5
+        id: deployment

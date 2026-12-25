@@ -12,3 +12,4 @@ venv/
 claude.md
 summarize_local.py
 The Gemma Bake-Off.md
+_site/

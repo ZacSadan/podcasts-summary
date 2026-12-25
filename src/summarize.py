@@ -980,9 +980,10 @@ def _summarize_with_models(episode, transcript_text: str, lang: str, settings: d
 # ── Formatting ────────────────────────────────────────────────────────────────
 
 def _format_output(episode, hebrew_summary: str, english_summary: str,
-                   urls: list, pipeline_steps: list) -> tuple[str, str]:
-    """Returns (full_text, telegram_text). full_text goes to results.txt.md;
-    telegram_text omits English summary and original description."""
+                   urls: list, pipeline_steps: list) -> tuple[str, str, dict]:
+    """Returns (full_text, telegram_text, feed_content). full_text goes to
+    results.txt.md; telegram_text omits English summary and original description;
+    feed_content holds the unformatted parts stored for the RSS feed."""
     from datetime import datetime, timezone
 
     # Clear English if it came out as Hebrew (extractive/model error)
@@ -992,6 +993,7 @@ def _format_output(episode, hebrew_summary: str, english_summary: str,
     desc_clean = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", episode.description or "")).strip()
 
     url_block = ""
+    links = []
     if urls:
         enriched = _enrich_urls(urls[:20])
         lines = []
@@ -999,6 +1001,7 @@ def _format_output(episode, hebrew_summary: str, english_summary: str,
         for u, title in enriched:
             if title.lower() in _SKIP_TITLES:
                 continue
+            links.append([u, title])
             lines.append(f"• [{title}]({u})" if title else f"• {u}")
         url_block = "\n\n**Links mentioned:**\n" + "\n".join(lines)
 
@@ -1031,12 +1034,18 @@ def _format_output(episode, hebrew_summary: str, english_summary: str,
 
     full_text = header + he_block + en_block + desc_block + "\n" + footer
     telegram_text = header + he_block + telegram_footer
-    return full_text, telegram_text
+    feed_content = {
+        "hebrew": hebrew_summary,
+        "english": english_summary,
+        "description": episode.description or "",
+        "links": links,
+    }
+    return full_text, telegram_text, feed_content
 
 
 # ── Public API ────────────────────────────────────────────────────────────────
 
-def summarize_episode(episode, transcript, settings: dict) -> tuple[str, str]:
+def summarize_episode(episode, transcript, settings: dict) -> tuple[str, str, dict]:
     lang = transcript.language or episode.language
     raw_text = transcript.text
     urls = _extract_urls(raw_text) + _extract_urls(episode.description or "")

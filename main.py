@@ -25,6 +25,8 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
+from src.summary_store import SUMMARIES_DIR, save_summary
+
 ROOT = Path(__file__).parent
 DATA_DIR = ROOT / "data"
 SEEN_PATH = DATA_DIR / "seen.json"
@@ -145,7 +147,8 @@ def _rebase_in_progress(run) -> bool:
 
 def commit_and_push_seen(episode_id: str) -> bool:
     """Commit and push data/seen.json right after marking an episode seen, so a later
-    crash or a next-run collision can never cause that episode to be resent.
+    crash or a next-run collision can never cause that episode to be resent. The
+    episode's stored summary (data/summaries/), if any, goes in the same commit.
 
     Returns True if the seen-mark is confirmed pushed (or there was nothing new to
     push), False if it could not be persisted — the caller must then stop processing
@@ -158,6 +161,8 @@ def commit_and_push_seen(episode_id: str) -> bool:
 
     try:
         run("git", "add", str(SEEN_PATH))
+        if SUMMARIES_DIR.exists():
+            run("git", "add", "-A", str(SUMMARIES_DIR))
         diff = run("git", "diff", "--cached", "--quiet", check=False)
         if diff.returncode == 0:
             return True  # nothing changed (e.g. entry already present)
@@ -599,7 +604,7 @@ def main():
             logger.info(f"  Transcript saved to {debug_path.name}")
 
         try:
-            summary, tg_summary = summarize_episode(episode, transcript, settings)
+            summary, tg_summary, feed_content = summarize_episode(episode, transcript, settings)
         except Exception as e:
             logger.error(f"  Summarization failed: {e}")
             mark_seen(seen, episode.id)
@@ -611,6 +616,11 @@ def main():
 
         if args.write_results:
             append_result(summary)
+        if not args.test:
+            try:
+                save_summary(episode, feed_content)
+            except Exception as e:
+                logger.error(f"  Could not store summary for the RSS feed: {e}")
         mark_seen(seen, episode.id)
         save_seen(seen)
         # Persist the seen-mark BEFORE sending to Telegram: if the push can't be
