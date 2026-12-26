@@ -1,0 +1,69 @@
+Feed: Greg Isenberg
+Episode: Master AI Agents in 2027 (Claude, Codex, Gemini)
+Method: description
+Language: en
+Words: 863
+URL: https://www.youtube.com/watch?v=UWYktifEeEc
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Gemini Neon is LIVE, bringing frontier-level intelligence with fast end-to-end task completion, try it for yourself: https://startup-ideas-pod.link/gemini-4-neon
+
+In this solo masterclass, I cover the core parts of using AI agents, from your first brief to a loop that improves your setup overnight. I explain how an agent differs from a chatbot, where to run one, and what to build around the model: briefs, memory, skills, evals, and schedules. I also share the lessons people usually learn around day 30, after something breaks, including why extra rules can slow an agent down and why safety limits belong in code. You'll leave with a 20-minute plan for tonight and a three-week plan after that.
+
+Timestamps
+00:00 – Intro
+01:16 – AI Agent Masterclass Overview
+03:20 – Sponsor: Google
+04:43 – Same Models, Different Results
+10:04 – Learning to Delegate
+15:16 – Giving Your Agent a Memory
+24:17 – Skills and Teaching the Agent
+29:09 – Agent Eval and Self Improvement Loops
+35:17 – Taste and the Human Edge
+39:28 – Growing your Agent Team
+45:45 – Staying Safe
+49:44 – Your First Three Weeks
+51:53 – Closing Thoughts
+
+Key Points
+
+• Brief an agent in five lines: goal, context, what done looks like, what to avoid, and how to check the work.
+• Keep who you are, how you write, and true facts about your business in a folder of plain text files.
+• Do a job once with your agent, correct it, then have it turn the work into a one-page skill.
+• Build a pass or fail eval from the mistakes in your last 30 runs.
+• Enforce safety in code with read-only access, draft-only mode, and hooks that block dangerous actions.
+• Start with one agent, and add more for independent tasks with clear finish lines.
+
+Numbered Section Summaries
+
+1. What an Agent Is and Where to Run It 
+
+An agent is a language model wrapped in software that gives it a loop and some hands, and people call that wrapper the harness. Most of us treat it like a brilliant hire we lock in an empty white room, then wipe their memory the next morning. You can run agents in a folder on your own computer with Claude Code, Codex, Google's Antigravity, Hermes Agent, or OpenClaw, or in the cloud with GrokBot. Pick the tool you're going to open tomorrow.
+
+2. Memory and Context Rot 
+
+Your brain folder can start with me.md, voice.md, facts.md, and decisions.md, plus short pages for people and projects. Have the agent interview you to fill them in, one question at a time. ETH Zurich researchers found that AI-generated agents.md files made agents slightly worse and pushed costs up around 20%, so I'd keep yours to one tight page. Long chats cause trouble too. Start a fresh session for each task, and ask for a one-page handoff when a chat starts dragging.
+
+3. Skills and Their Traps 
+
+A skill is a one-page SOP for one job, written in plain English. Open it with a description that uses the words you'd say out loud, explain the why behind each rule, and end with a dated log of mistakes. Test a new skill in a blank session, and move any reminder you had to type into the file. Give mechanical steps, like summing revenue from a CSV, to a small script. Read community skills closely before you install them, since Snyk audited nearly 4,000 and found security flaws in over a third.
+
+4. Evals and the Overnight Loop 
+
+An eval is a test with an answer key. Mark your last 30 runs pass or fail, pull about 20 real examples of past work, and write three to six pass or fail questions from the failures you see. Once you trust the test, an agent can edit the skill overnight, keep each change that raises the pass rate, and undo the rest, a pattern that took off after Andrej Karpathy used it on training code. Keep reading the outputs yourself, because a sterile 40-word bullet list can pass every rule. Evals also show you what to delete: Vercel cut about 80% of the tools from an internal data agent, and accuracy went from 80% to 100%.
+
+5. Taste and Agency 
+
+It's easy to spend 12 hours reorganizing your brain folder to dodge 10 uncomfortable customer emails, and I'm calling myself out on that too. You build taste through rejection, so ask for five versions, pick the one you'd put your name on, and write a sentence on why the other four lost. Save those lines in taste.md and have a separate editor agent review work against it. For agency, keep a running annoyance list and spend an afternoon each week having an agent fix the one that costs you the most time. Stay close to your craft, and if your co-founder is having a brutal week, pick up the phone.
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/

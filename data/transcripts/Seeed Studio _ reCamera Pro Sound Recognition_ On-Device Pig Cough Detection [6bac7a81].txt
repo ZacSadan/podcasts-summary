@@ -1,0 +1,40 @@
+Feed: Seeed Studio
+Episode: reCamera Pro Sound Recognition: On-Device Pig Cough Detection
+Method: description
+Language: en
+Words: 211
+URL: https://www.youtube.com/watch?v=2IPzULhOxp0
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Learn how to train reCamera Pro to recognize the sound of a pig coughing, with sound recognition running entirely on the device.
+
+In this demo, we use Acoustic Lab, the built-in sound training tool, to collect audio samples, train a custom model and set it up to trigger an event when it hears a cough.
+
+What you'll see:
+• Opening Acoustic Lab in the Web UI
+• Recording pig cough samples and background noise
+• Training a custom sound model on the device
+• Deploying the model as a sound event trigger
+• Testing and improving detection accuracy
+
+Why it matters: coughing can be an early sign of respiratory trouble in pigs. Sound monitoring can help flag it for a closer look. It doesn't replace a veterinarian's diagnosis.
+
+Documentation: https://wiki.seeedstudio.com/recamera_pro_acoustic_lab_usage/
+
+Timestamps:
+0:00 -00:13 Intro
+0:28 - 01:21 Collecting samples
+1:21 - 1:26 Training the model
+01:27 - 01:48 Deployment and testing
+
+🐷 What should we build next?
+Would you like to see a demo that combines sound and vision to spot early signs of illness in pigs? Comment "YES" and tell us which signs you'd want it to catch. Subscribe for more livestock AI demos.
+
+Device info: https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&utm_medium=social+media&utm_campaign=pig+coughing+sound+train
+
+💬 Contact Us:
+techsupport@seeed.io
+
+#PigFarming #reCameraPro #SmartFarming #SoundRecognition #theGotoAIcameraforYOLOattheedge #Seeed #SeeedStudio #HowToBuildAnAICamera #EdgeAI
