@@ -1,0 +1,27 @@
+{
+  "id": "yt:video:2IPzULhOxp0",
+  "feed_name": "Seeed Studio",
+  "feed_type": "youtube_rss",
+  "title": "reCamera Pro Sound Recognition: On-Device Pig Cough Detection",
+  "author": "Seeed Studio",
+  "url": "https://www.youtube.com/watch?v=2IPzULhOxp0",
+  "published": "2026-12-25T16:14:12+00:00",
+  "generated": "2026-12-26T09:43:03.043909+00:00",
+  "hebrew": "**הדגמת זיהוי צלילים של reCamera Pro**\n\n*   הפרק מדגים אימון את reCamera Pro לזיהוי קול חזיר שמקל כשהוא משתעל כולו על המכשיר באמצעות Acoustic Lab, כלי אימון הצליל המובנה שלו. *   התהליך כולל פתיחת Acoustic Lab בממשק ה-Web UI, הקלטת דוגמאות של שתיית חזירים ורעש רקע, אימון מודל צליל מותאם באופן מקומי והפעלת מודל זה כטריגר לאירועי צלילים לצורך בדיקה. *   יכולת זו משמעותית מכיוון ששתייה יכולה להצביע על בעיות נשימה מוקדמות בחזירים, מה שמאפשר לניטור קול לסמן בעיות פוטנציאליות לבדיקה וטרינרית; עם זאת, זה אינו מחליף אבחנה מקצועית.",
+  "english": "**reCamera Pro Sound Recognition Demo**\n\n*   The episode demonstrates training reCamera Pro to recognize the sound of a pig coughing entirely on-device using Acoustic Lab, its built-in sound training tool.\n*   The process involves opening Acoustic Lab in the Web UI, recording samples of both pig coughs and background noise, training a custom sound model locally, and deploying this model as a sound event trigger for testing.\n*   This capability is significant because coughing can indicate early respiratory issues in pigs, allowing sound monitoring to flag potential problems for veterinary review; however, it does not replace professional diagnosis.\n*   Documentation detailing the usage of reCamera Pro Acoustic Lab is available at https://wiki.seeedstudio.com/recamera_pro_acoustic_lab_usage/.\n*   Device specifications are provided at https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&utm_medium=social+media&utm_campaign=pig+coughing+sound+train.",
+  "description": "Learn how to train reCamera Pro to recognize the sound of a pig coughing, with sound recognition running entirely on the device.\n\nIn this demo, we use Acoustic Lab, the built-in sound training tool, to collect audio samples, train a custom model and set it up to trigger an event when it hears a cough.\n\nWhat you'll see:\n• Opening Acoustic Lab in the Web UI\n• Recording pig cough samples and background noise\n• Training a custom sound model on the device\n• Deploying the model as a sound event trigger\n• Testing and improving detection accuracy\n\nWhy it matters: coughing can be an early sign of respiratory trouble in pigs. Sound monitoring can help flag it for a closer look. It doesn't replace a veterinarian's diagnosis.\n\nDocumentation: https://wiki.seeedstudio.com/recamera_pro_acoustic_lab_usage/\n\nTimestamps:\n0:00 -00:13 Intro\n0:28 - 01:21 Collecting samples\n1:21 - 1:26 Training the model\n01:27 - 01:48 Deployment and testing\n\n🐷 What should we build next?\nWould you like to see a demo that combines sound and vision to spot early signs of illness in pigs? Comment \"YES\" and tell us which signs you'd want it to catch. Subscribe for more livestock AI demos.\n\nDevice info: https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&amp;utm_medium=social+media&amp;utm_campaign=pig+coughing+sound+train\n\n💬 Contact Us:\ntechsupport@seeed.io\n\n#PigFarming #reCameraPro #SmartFarming #SoundRecognition #theGotoAIcameraforYOLOattheedge #Seeed #SeeedStudio #HowToBuildAnAICamera #EdgeAI",
+  "links": [
+    [
+      "https://wiki.seeedstudio.com/recamera_pro_acoustic_lab_usage/",
+      "Train a Sound Model | Seeed Studio Wiki"
+    ],
+    [
+      "https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&utm_medium=social+media&utm_campaign=pig+coughing+sound+train",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reCamera-Pro-2GB.html?utm_source=youtube&amp;utm_medium=social+media&amp;utm_campaign=pig+coughing+sound+train",
+      ""
+    ]
+  ]
+}
