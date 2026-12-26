@@ -1,0 +1,18 @@
+Feed: Israeli Tech Radar
+Episode: פרק חדש בפודקאסט Tech Radar Voice by Tikal 🎙️
+Method: description
+Language: he
+Words: 111
+URL: https://www.youtube.com/shorts/aJAJ2uDlN3Q
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+סדרת Chief Engineering ממשיכה עם הפרק השלושה עשר, בהובלת ליאור כנפי, Founder & CEO של Tikal.
+בפרק ליאור מארח את שחר פולק, Head of Engineering ב ImagenAI, לשיחה על יותר מעשרים שנה בכל תפקיד אפשרי ב R&D, מהעובד הראשון ב BreezoMeter ועד הובלת ההנדסה ב ImagenAI.
+הם מדברים על מה זה scale אמיתי של מיליארדים, על הפעם שבה התפקיד שרצה הלך למישהו אחר, ועל צוותי קומנדו שהצילו לקוחות שעמדו לעזוב.
+וגם על הפער בין ה AI hype לבין פרודקשן, על גיוס לפי ownership ולא לפי תארים, ועל איך מכינים repositories לעבודה עם agents.
+הפרק כבר באוויר 🎧
+
+🎧 רוצים לשמוע עוד?
+לחצו על הפרק המלא: Chief Engineering Ep.13 With Shahar Polak

@@ -1,0 +1,35 @@
+Feed: Seeed Studio
+Episode: Real-Time Dual-Arm Teleoperation on reBot Arm T701 HT| Bimanual Pick & Place
+Method: description
+Language: en
+Words: 148
+URL: https://www.youtube.com/watch?v=pzvXjv5ad_I
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+One arm learns to operate.
+Two arms start to work.
+
+Live bimanual teleoperation on the reBot Arm T701 HT — an open-source dual-arm platform built for Physical AI research and real collaborative manipulation.
+
+From data collection → trajectory replay → force control → policy deployment.
+All on one platform.
+
+🔗 Explore reBot Arm T701 HT:
+https://www.seeedstudio.com/reBot-Arm-T701-HT-p-7044.html
+
+⚙️ Key Specs
+• 14+2 DOF (7 DOF per arm + dual grippers)
+• 1,596 mm dual-arm span
+• 10 kg peak payload / 6 kg rated per arm
+• ±0.5 mm repeatability | up to 1 m/s end-effector speed
+• 48 V system | CAN FD communication
+
+🔓 Open by Design
+🔹 Open Hardware, CAD & BOM
+🔹 Open SDK (ROS 1 / ROS 2, MoveIt, Python SDK, Pinocchio)
+🔹 Open Model (Dual-arm URDF & STL meshes)
+🔹 Gravity compensation, impedance control, moveJ / moveL
+
+#Teleoperation #DualArmRobot #PhysicalAI #OpenSourceRobotics #ImitationLearning #reBotArm
