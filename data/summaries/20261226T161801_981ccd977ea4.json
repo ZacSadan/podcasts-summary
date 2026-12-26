@@ -1,0 +1,19 @@
+{
+  "id": "yt:video:pzvXjv5ad_I",
+  "feed_name": "Seeed Studio",
+  "feed_type": "youtube_rss",
+  "title": "Real-Time Dual-Arm Teleoperation on reBot Arm T701 HT| Bimanual Pick & Place",
+  "author": "Seeed Studio",
+  "url": "https://www.youtube.com/watch?v=pzvXjv5ad_I",
+  "published": "2026-12-24T10:08:40+00:00",
+  "generated": "2026-12-26T16:18:01.138991+00:00",
+  "hebrew": "**יכולות reBot Arm T701 HT**\n\n* הדיון התמקד ב-reBot Arm T701 HT, פלטפורמה בעלת שני זרועות בקוד פתוח שתוכננה למחקר Physical AI ולמניפולציה משותפת. * היא תומכת בתהליך עבודה הנמשך מהצטברות נתונים דרך הפעלת מסלולים, בקרת כוח ועד לפריסת מדיניות, והכל במערכת אחת. **מפרטים טכניים ותכונות**\n\n* החומרה כוללת 14+2 DOF (7 DOF לזרוע ועוד שני מופקדים) עם מ של זרועות כפול בגובה 1,596 mm. * לכל זרוע יש קיבולת משקל מקסימלית של 10 kg ומשקל מוגדר של 6 kg, תוך שמירה על יכולת חזרתיות של ±0.5 mm ומהירות מפעיל קצה של עד 1 m/s. * המערכת פועלת במערכת 48 V המשתמשת בתקשורת CAN FD. **היבטים של עיצוב פתוח**\n\n* הפלטפורמה היא פתוחה בעיצורה, ומספקת Open Hardware, CAD & BOM, ו-Open SDK התומך ב-ROS 1 / ROS 2, MoveIt, Python SDK ו-Pinocchio.",
+  "english": "**reBot Arm T701 HT Capabilities**\n\n*   The discussion focused on the reBot Arm T701 HT, an open-source dual-arm platform designed for Physical AI research and collaborative manipulation.\n*   It supports a workflow spanning from data collection through trajectory replay, force control, to policy deployment all within one system.\n\n**Technical Specifications & Features**\n\n*   The hardware features 14+2 DOF (7 DOF per arm plus dual grippers) with a 1,596 mm dual-arm span.\n*   Each arm has a peak payload capacity of 10 kg and a rated payload of 6 kg, boasting ±0.5 mm repeatability and an end-effector speed up to 1 m/s.\n*   The system operates on a 48 V system utilizing CAN FD communication.\n\n**Open Design Aspects**\n\n*   The platform is open by design, providing Open Hardware, CAD & BOM, and an Open SDK supporting ROS 1 / ROS 2, MoveIt, Python SDK, and Pinocchio.\n*   Furthermore, it includes an Open Model featuring Dual-arm URDF & STL meshes, along with gravity compensation and impedance control capabilities (moveJ / moveL).",
+  "description": "One arm learns to operate.\nTwo arms start to work.\n\nLive bimanual teleoperation on the reBot Arm T701 HT — an open-source dual-arm platform built for Physical AI research and real collaborative manipulation.\n\nFrom data collection → trajectory replay → force control → policy deployment.\nAll on one platform.\n\n🔗 Explore reBot Arm T701 HT:\nhttps://www.seeedstudio.com/reBot-Arm-T701-HT-p-7044.html\n\n⚙️ Key Specs\n• 14+2 DOF (7 DOF per arm + dual grippers)\n• 1,596 mm dual-arm span\n• 10 kg peak payload / 6 kg rated per arm\n• ±0.5 mm repeatability | up to 1 m/s end-effector speed\n• 48 V system | CAN FD communication\n\n🔓 Open by Design\n🔹 Open Hardware, CAD & BOM\n🔹 Open SDK (ROS 1 / ROS 2, MoveIt, Python SDK, Pinocchio)\n🔹 Open Model (Dual-arm URDF & STL meshes)\n🔹 Gravity compensation, impedance control, moveJ / moveL\n\n#Teleoperation #DualArmRobot #PhysicalAI #OpenSourceRobotics #ImitationLearning #reBotArm",
+  "links": [
+    [
+      "https://www.seeedstudio.com/reBot-Arm-T701-HT-p-7044.html",
+      ""
+    ]
+  ]
+}
