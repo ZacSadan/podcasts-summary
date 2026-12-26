@@ -1,0 +1,48 @@
+Feed: Creative Channel
+Episode: 140W Laptop Fast Charging - CUKTECH 20 Power Bank 25000mAh | 210W Max | Review & Teardown
+Method: description
+Language: en
+Words: 278
+URL: https://www.youtube.com/watch?v=RIC3GQtuekc
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+How can a power bank with just five battery cells deliver up to 210W of power?
+
+In this video, I review and completely disassemble the CUKTECH 20 2C1A, a 25,000mAh high-performance power bank featuring 140W USB-C Power Delivery, Xiaomi 120W fast charging support, and a real-time color display.
+
+We'll take a closer look at the battery cells, circuit boards, power management chips, cooling system, and the engineering that makes this compact power bank capable of charging laptops, smartphones, and multiple devices simultaneously.
+
+Is the internal build quality really worth the price? Let's find out!
+
+🔋 CUKTECH 20 (P23) Specifications
+
+• Battery capacity – 25,000mAh / 90Wh
+• Maximum combined output – 210W
+• USB-C1 – 140W PD 3.1 EPR
+• USB-C2 – Up to 60W PPS
+• USB-A – Up to 30W
+• Maximum input – 110W
+• Xiaomi 120W fast charging support
+• Real-time color display
+
+🔧 What's covered in this video
+
+• Design and build quality
+• Fast charging protocol detection with the WITRN K2
+• Complete power bank teardown
+• Five 21700 lithium-ion battery cells
+• Dual-PCB architecture
+• Bidirectional buck-boost converters
+• Charging protocol controllers
+• Battery protection and thermal management
+• Internal component analysis
+
+Maximum power ratings are based on manufacturer specifications and supported charging profiles. Actual charging performance depends on the connected devices, cables, and operating conditions.
+
+⚠️ Disclaimer: This video is for educational and informational purposes. Disassembling lithium-ion battery packs can cause short circuits, fire, or serious injury and may void the warranty.
+
+Thanks for watching! Subscribe for more electronics teardowns, technology reviews, engineering projects, and DIY experiments.
+
+#CUKTECH20 #PowerBank #Teardown #CUKTECH #210W #25000mAh #FastCharging #Electronics #BatteryTechnology #USBC #PD31 #Engineering #TechReview
