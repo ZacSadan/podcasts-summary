@@ -435,3 +435,6 @@ feeds:
 - name: TRIGGERnometry
   url: "https://feeds.megaphone.fm/AALT9618167458"
 
+- name: מעבר למודל
+  url: "https://media.rss.com/beyondthemodel/feed.xml"
+  spotify_url: "https://open.spotify.com/show/2OLTpyueb1KssnUkj43Pqw"
