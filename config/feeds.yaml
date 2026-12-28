@@ -254,6 +254,12 @@ feeds:
 - name: Google Israel
   url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCK8sQmJBp8GCxrOtXWBpyEA"
 
+- name: AWS Israel
+  url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCHF2DBAUHYG5jImGlcioybQ"
+
+- name: מפתחים מחוץ לקופסה
+  url: "https://www.youtube.com/feeds/videos.xml?channel_id=UCFHagTiMptZc8r64v1k7EsQ"
+
 - name: Seeed Studio
   url: "https://www.youtube.com/feeds/videos.xml?channel_id=UC5mX-JaRWXc8cBc1gm5kKhg"
 
