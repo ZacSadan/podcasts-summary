@@ -1,0 +1,23 @@
+{
+  "id": "yt:video:s1YlrZTbby8",
+  "feed_name": "Seeed Studio",
+  "feed_type": "youtube_rss",
+  "title": "SO-ARM101 Unboxing |Get Started with Hugging Face LeRobot on Seeed SO-ARM101",
+  "author": "Seeed Studio",
+  "url": "https://www.youtube.com/watch?v=s1YlrZTbby8",
+  "published": "2026-12-28T08:57:45+00:00",
+  "generated": "2026-12-29T17:38:33.766547+00:00",
+  "hebrew": "סדרת הדרכה ידנית על SO-ARM101 במסגרת LeRobot חיבוק פנים. מחיבור לחומרה וכיול סרוו כל הדרך למדיניות מאומן פועל על הזרוע האמיתית. בצע יחד, צעד אחר צעד, ולהשלים הראשון שלך SO-Arm101 × בפועל רובוט Le. בצע את ההדרכה צעד אחר צעד: למד עוד על קורס SO-זרוע פיזיקלי AI.",
+  "english": "Hands-on tutorial series on SO-ARM101 in the Hugging Face LeRobot framework. From hardware connection and servo calibration all the way to a trained policy running on the real arm. Follow along, step by step, and complete your first SO- ARM101 × Le Robot practice. Follow the step-by-step tutorial: Learn more about the SO-arm Physical AI course.",
+  "description": "How do you get started with a robot arm — and teach it to pick up objects on its own? \n\nIn this hands-on tutorial series from Seeed Studio, you'll complete a full getting-started practice with SO-ARM101 in the Hugging Face LeRobot framework — from hardware connection and servo calibration all the way to a trained policy running on the real arm.\n\nFollow the step-by-step tutorial: https://wiki.seeedstudio.com/lerobot_so100m_new/\nLearn more about the SO-ARM Physical AI course:\nhttps://wiki.seeedstudio.com/robotics/soarm_physical_ai_course_introduction/\n\nFollow along, step by step, and complete your first SO-ARM101 × LeRobot practice. SO-ARM101 LeRobot — the detailed getting-started tutorial series.",
+  "links": [
+    [
+      "https://wiki.seeedstudio.com/lerobot_so100m_new/",
+      "Getting Started with Seeed SO-101 in LeRobot | Seeed Studio Wiki"
+    ],
+    [
+      "https://wiki.seeedstudio.com/robotics/soarm_physical_ai_course_introduction/",
+      "SO-ARM Physical AI Beginner's Course | Seeed Studio Wiki"
+    ]
+  ]
+}
