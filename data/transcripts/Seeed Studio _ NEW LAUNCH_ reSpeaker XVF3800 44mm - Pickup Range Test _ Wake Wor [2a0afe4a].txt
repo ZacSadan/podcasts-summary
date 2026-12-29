@@ -1,0 +1,34 @@
+Feed: Seeed Studio
+Episode: NEW LAUNCH: reSpeaker XVF3800 44mm - Pickup Range Test + Wake Word Detection
+Method: description
+Language: en
+Words: 170
+URL: https://www.youtube.com/watch?v=c2YlYYmCo-I
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Meet the new reSpeaker XVF3800 44mm: A compact Voice Interface for Interactive Voice AI!!!
+
+This 4-mic array is designed for smart home devices, voice assistants, robotics, and embedded AI applications. 🤖✨
+
+
+🛒 reSpeaker XVF3800 44mm: 
+https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-p-7086.html
+🛒 reSpeaker XVF3800 44mm with XIAO ESP32S3 Plus:
+https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-XIAO-ESP32S3-Plus-p-7088.html
+🛒 reSpeaker XVF3800 44mm with Case:
+https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-p-7087.html
+🛒 reSpeaker XVF3800 44mm with XIAO ESP32S3 Plus + Case:
+https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-XIAO-ESP32S3-Plus-p-7089.html
+🛒 reSpeaker XVF3800 44mm Speaker Expansion: 
+https://www.seeedstudio.com/reSpeaker-XVF3800-44mm-Speaker-Expansion-p-7090.html
+
+
+In this video, we're putting its far-field voice pickup capabilities to the test!
+
+How far can it hear you? Whether you're standing 1m, 3m, or even 5m+ away, the reSpeaker XVF3800 44mm delivers fast and accurate wake word detection, capturing your voice from a distance without needing to speak directly into the microphone. 🗣️
+
+Powered by the XMOS XVF3800 voice processor and a 4-microphone array, it combines advanced beamforming and voice processing technologies to enable reliable 360° voice interaction, even in challenging environments.
+
+#SeeedStudio #reSpeaker #MicrophoneArray #XMOS #VoiceAI #SoundAI #EdgeAI #VoiceInterface #SmartHome #HomeAssistant #ESPHome #XIAO #ESP32S3 #VoiceAssistant #VoiceControl #reSpeakerForInteractiveVoiceAI #TheAIHardwarePartner

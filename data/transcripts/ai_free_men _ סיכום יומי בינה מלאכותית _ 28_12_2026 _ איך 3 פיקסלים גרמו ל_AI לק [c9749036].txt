@@ -1,0 +1,42 @@
+Feed: ai_free_men
+Episode: סיכום יומי בינה מלאכותית | 28.12.2026 | איך 3 פיקסלים גרמו ל־AI לקרוא 8 בתור 3?
+Method: description
+Language: he
+Words: 226
+URL: https://www.youtube.com/watch?v=wOmJ4DvvEuI
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+כתבנו 8. המחשב קרא 8. הזזנו את הציור שלוש משבצות ימינה, ופתאום הוא קרא 3. אם שתי הלולאות עדיין שם, איך זה קרה?
+
+בסיכום היומי של 28 בדצמבר חזרנו על הניסוי עם 10,000 תמונות של ספרות בכתב יד. בסוף הפרק בדקנו שוב רק את הציורים שנשארו שלמים אחרי ההזזה.
+
+00:00 איך תוכנה של 154 בייטים קוראת כתב יד?
+01:21 מה קורה כשמכסים את המגש בתנור החכם של סמסונג?
+02:41 שתי כוסות קפה ומצלמה בכף היד של רובוט
+03:57 למה להוסיף עוד מסך לגב הטלפון?
+05:08 מתי קלט עולה פי 50 פחות במודל החדש של Kimi?
+06:28 מבחן שלושת הפיקסלים ותוצאות הבדיקה החוזרת
+
+איך בדקנו
+הרצנו במחשב שלנו את שיטת הזיהוי שפרסם מיילס קרנמר על קבוצת המבחן של MNIST. הזזנו את הציורים ימינה ללא גלישה לצד השני ומילאנו באפסים את השטח שהתפנה. בבדיקה החוזרת נכללו רק 9,406 תמונות שבהן שלוש העמודות האחרונות היו ריקות. התוצאות שייכות למסווג הזה ולמבחן הזה. גודל הקוד אינו כולל את Python ואת NumPy.
+
+הקטעים על המוצרים הם הדמיות תלת־ממד לפי פרסומי החברות לקראת CES 2027. מבחן הקפה וסיפור העוגה הם דוגמאות שלנו. המחירים של Kimi מתייחסים למיליון יחידות קלט בכל מסלול. שאלות חדשות, כתיבה למטמון והפקת תשובות עשויות לעלות בנפרד.
+
+מקורות וקריאה נוספת
+מיילס קרנמר והמסווג הזעיר
+https://x.com/MilesCranmer/status/2137236204248764563
+מאגר התמונות
+https://keras.io/api/datasets/mnist/
+התנור של סמסונג
+https://www.prnewswire.com/news-releases/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027-302974356.html
+המצלמה והיד של LG Innotek
+https://www.prnewswire.com/news-releases/lg-innotek-to-unveil-innovative-solutions-for-the-physical-ai-era-at-ces-2027-302975177.html
+Moonphase Flip
+https://hellomoonphase.com/
+Kimi K3.2 Flash
+https://x.com/Kimi_Moonshot/status/2137580165806903682
+https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart
+
+#בינהמלאכותית #AI #רובוטיקה

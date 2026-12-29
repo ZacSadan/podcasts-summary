@@ -1,0 +1,76 @@
+Feed: Greg Isenberg
+Episode: AI Agents for Marketing FULL COURSE (2027)
+Method: description
+Language: en
+Words: 804
+URL: https://www.youtube.com/watch?v=ITJs0RaRNEc
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+I bring Cody Schneider, who runs Graphed, back on the podcast to show how marketing is being open sourced and how you can build custom marketing software with a coding agent. He installs tools from Graphed’s marketing skills directory live, including a UGC ad studio, an ad spy tool, lead enrichment tables, and an AI marketing employee that lives in Slack. We talk about whether AI UGC ads get results, why flexible tools matter while models and harnesses keep changing, and what's left to build in software. If you run a business, sell marketing services, or want to become a marketing engineer, you'll leave with a toolkit you can install today.
+
+Links Mentioned:
+Cody’s Marketing Skills: https://startup-ideas-pod.link/cody-marketing-skills-2
+FREE Marketing Engineering Course: https://startup-ideas-pod.link/GTM
+
+Timestamps
+00:00:00 – Intro
+00:03:32 – Marketing Goes Open Source
+00:09:50 – Building Your Own Tools
+00:18:25 – Answering the Skeptics
+00:25:13 – Replacing the Software You Rent
+00:29:21 – Hiring an AI Employee i
+00:34:33 – Staying Flexible
+00:40:00 – Expanding the Toolkit
+00:56:22 – Letting Agents Run the Work
+00:59:30– Where the Opportunity Is
+01:06:26 – Teaching AI to Think Like You
+01:14:23 – Your Next Career Move
+01:16:08 – Closing Thoughts
+
+Numbered Section Summaries
+
+1. Marketing Goes Open Source 
+
+Cody starts with Corey Haynes' marketing skills, a set of pre-built prompts, and then moves to skills that install full pieces of software. Your coding agent sets the tool up, uses it for you, and changes it when you ask. The agent needs three things to do this work: a live data stream, a tool router, and a place to host the code. I want marketers to feel at home on GitHub, and I've seen the quality of these skills jump in the last five months.
+
+2. The UGC Ad Studio 
+
+Cody asks Claude Code to research Idea Browser's customers and write 10 scripts for a campaign. The studio turns each script into a voice read, sends the audio, script, and avatar image to SeedDance, and tightens the pacing with a word-by-word transcript. When the scripts go missing from the campaign, he sends the agent a screenshot and asks for a fix. He also has it add a bulk download button and start on motion graphics with Mirage Tesseract.
+
+3. Do AI UGC Ads Work? 
+
+Someone quote-tweeted our last episode and called it marketing slop, so I ask Cody for his official response. He says "skill issue," then explains that his team ships tens of thousands of ads a month and connects them to live data. A $3 avatar video tells him within hours if a concept works, and he sees human reads paying off most for companies spending millions a month
+
+4. Lead Enrichment and a Slack Employee 
+
+Cody built his Clay-style enrichment table in about 30 minutes, and he uses it to find marketing directors who post about AI transformation and then look up their emails. Next he shows an AI employee in Slack that runs Claude Code on a cloud computer. It pulls the people who engaged with one of my LinkedIn posts, works on static ads for Orion Sleep, and sets up a daily search for new leads. 
+
+5. Staying Flexible 
+
+I ask why you'd build this when plenty of startups sell an AI teammate. Cody says point tools serve the middle of the bell curve, and the value sits in the tails, where your company does things its own way. He expects the best harness to keep changing, so he keeps the infrastructure steady and swaps the harness on top.
+
+6. Search, SEO, and Video 
+
+The AI search tool tracks prompts, competitors, citations, and sentiment, and Cody built it in about an hour and a half. He also shows an SEO tool for keyword gaps and backlinks, and asks his agent to add YouTube rankings. The video editor transcribes an hour of footage in two to three minutes and takes edit requests as comments at specific moments.
+
+7. Agents That Run Whole Workflows 
+
+Cody turned his Google Ads process into an agent that runs every day in the cloud. It looks for keywords, turns off losers, moves winners into their own campaign, and splits the budget 80-20, and he can trace every action it takes. He's also testing agents that email new signups one-to-one to help them get started. For software founders, he sees infrastructure and distribution as what's left, and I'd add accountability, because people pay to hand a problem to someone else.
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/
+
+FIND CODY ON SOCIAL:
+
+Cody’s startup: https://www.graphed.com/
+X/Twitter: https://x.com/codyschneiderxx
+Youtube: https://www.youtube.com/@codyschneiderx

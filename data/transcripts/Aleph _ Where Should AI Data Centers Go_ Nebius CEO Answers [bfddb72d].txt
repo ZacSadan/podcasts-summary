@@ -1,0 +1,17 @@
+Feed: Aleph
+Episode: Where Should AI Data Centers Go? Nebius CEO Answers
+Method: description
+Language: en
+Words: 52
+URL: https://www.youtube.com/shorts/BVTfoI2Ofp4
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Arkady Volozh, founder and CEO of Nebius, on the race for data center capacity.
+
+Michael Eisenberg asks where Nebius wants to build. Arkady's says a lot about how fierce the competition has become between neoclouds, hyperscalers, and the big AI labs.
+
+Watch the full episode on Invested
+
+#Shorts #Nebius #DataCenters #AIInfrastructure #Invested

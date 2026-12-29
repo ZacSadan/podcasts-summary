@@ -1,0 +1,19 @@
+Feed: Seeed Studio
+Episode: SO-ARM101 Unboxing |Get Started with Hugging Face LeRobot on Seeed SO-ARM101
+Method: description
+Language: en
+Words: 96
+URL: https://www.youtube.com/watch?v=s1YlrZTbby8
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+How do you get started with a robot arm — and teach it to pick up objects on its own? 
+
+In this hands-on tutorial series from Seeed Studio, you'll complete a full getting-started practice with SO-ARM101 in the Hugging Face LeRobot framework — from hardware connection and servo calibration all the way to a trained policy running on the real arm.
+
+Follow the step-by-step tutorial: https://wiki.seeedstudio.com/lerobot_so100m_new/
+Learn more about the SO-ARM Physical AI course:
+https://wiki.seeedstudio.com/robotics/soarm_physical_ai_course_introduction/
+
+Follow along, step by step, and complete your first SO-ARM101 × LeRobot practice. SO-ARM101 LeRobot — the detailed getting-started tutorial series.

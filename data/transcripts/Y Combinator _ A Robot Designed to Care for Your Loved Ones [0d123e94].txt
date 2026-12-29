@@ -1,0 +1,15 @@
+Feed: Y Combinator
+Episode: A Robot Designed to Care for Your Loved Ones
+Method: description
+Language: en
+Words: 61
+URL: https://www.youtube.com/shorts/G-b0y9UmtNA
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Rhem Labs (F26) is building robots to help families care for their loved ones at home.
+
+Their first robot, Rhosie, is designed to bring you your medication, remind you to take it, and call a family member if you fall.
+
+For Jacob Shen and his dad, building Rhosie was personal. They've been caregivers for their family members for over 20 years.

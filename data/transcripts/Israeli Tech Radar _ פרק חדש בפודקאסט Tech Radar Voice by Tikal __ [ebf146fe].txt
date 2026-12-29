@@ -1,0 +1,18 @@
+Feed: Israeli Tech Radar
+Episode: פרק חדש בפודקאסט Tech Radar Voice by Tikal 🎙️
+Method: description
+Language: he
+Words: 111
+URL: https://www.youtube.com/shorts/TjZ7OHjM8nk
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+סדרת Chief Engineering ממשיכה עם הפרק הארבעה עשר, בהובלת ליאור כנפי, Founder & CEO של Tikal.
+בפרק ליאור מארח את ג'ני ברוק, SVP of Engineering ב Semperis, לשיחה על הדרך מפיתוח סימולטורי טיסה באלביט, דרך Philips ו Armis, ועד להובלת ארגון פיתוח גלובלי של 150 מהנדסים.
+הם מדברים על השולחנות שבהם מתקבלות ההחלטות, על איך נשארים חדים כשהכל עובר דרכך, ועל למה מנהל לא נכנס לארגון בלי ראיון איתה.
+וגם על כפילויות בין צוותים בעידן שבו קוד הוא זול, על הגבול העליון של עלויות AI, ועל מי אחראי על ה taste של המוצר.
+הפרק כבר באוויר 🎧
+
+🎧 רוצים לשמוע עוד?
+לחצו על הפרק המלא: Chief Engineering Ep.14 With Jenny Bruk
