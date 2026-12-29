@@ -1,0 +1,35 @@
+{
+  "id": "yt:video:Kg7neDSAFiY",
+  "feed_name": "Seeed Studio",
+  "feed_type": "youtube_rss",
+  "title": "NEW LAUNCH: reSpeaker XVF3800 44mm - AEC Test + Wake Word Detection = Full-duplex Voice Interaction",
+  "author": "Seeed Studio",
+  "url": "https://www.youtube.com/watch?v=Kg7neDSAFiY",
+  "published": "2026-12-28T10:55:35+00:00",
+  "generated": "2026-12-29T17:28:30.538334+00:00",
+  "hebrew": "**סקירה של המוצר reSpeaker XVF3800 44mm**\n\n*   ה-reSpeaker XVF3800 44mm הוא ממשק קולי קומפקטי שתוכנן ליישומים AI מוטמעים, מכשירי בית חכם, עוזרים קוליים ורובוטיקה. *   הוא כולל מערך של 4 מיקרופונים ומנצל את מעבד הקול XMOS XVF3800 כדי לאפשר אינטראקציה קולית דו-כיוונית מלאה (full-duplex). **דגשים במבחני ביצועים**\n\n*   המכשיר נבדק בהתמודדות עם פקודות קוליות בזמן שמוזיקה ברקע מתנגנת. *   טכנולוגיית Acoustic Echo Cancellation (AEC) המתקדמת שלו מאפשרת לו להבחין בין פקודות קוליות לבין השמעה אודיו בצורה חלקה.",
+  "english": "**reSpeaker XVF3800 44mm Product Overview**\n\n*   The reSpeaker XVF3800 44mm is a compact Voice Interface designed for embedded AI applications, smart home devices, voice assistants, and robotics.\n*   It features a 4-mic array and utilizes the XMOS XVF3800 voice processor to enable full-duplex voice interaction.\n\n**Performance Testing Highlights**\n\n*   The device was tested for handling voice commands while background music is playing.\n*   Its advanced Acoustic Echo Cancellation (AEC) technology allows it to distinguish voice commands from audio playback seamlessly.\n*   Key functions demonstrated include: Wake Word Detection with background music, Voice Interruption capabilities against ongoing audio, and accurate Voice Command Recognition without stopping the music.\n\n**Available Configurations**\n\n*   Various kits are available, including options with XIAO ESP32S3 Plus (links provided for 4-mic array alone, with XIAO ESP32S3 Plus, with Case, and with both).\n*   A Speaker Expansion option is also listed.",
+  "description": "Meet the new reSpeaker XVF3800 44mm! A compact Voice Interface for Interactive Voice AI!!!\n\nThis 4-mic array is designed for smart home devices, voice assistants, robotics, and embedded AI applications. 🤖✨\n\n\n🛒 reSpeaker XVF3800 44mm: \nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-p-7086.html\n🛒 reSpeaker XVF3800 44mm with XIAO ESP32S3 Plus:\nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-XIAO-ESP32S3-Plus-p-7088.html\n🛒 reSpeaker XVF3800 44mm with Case:\nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-p-7087.html\n🛒 reSpeaker XVF3800 44mm with XIAO ESP32S3 Plus + Case:\nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-XIAO-ESP32S3-Plus-p-7089.html\n🛒 reSpeaker XVF3800 44mm Speaker Expansion: \nhttps://www.seeedstudio.com/reSpeaker-XVF3800-44mm-Speaker-Expansion-p-7090.html\n\n\nIn this video, we're testing how well the reSpeaker XVF3800 44mm handles voice interaction with the system playing background music!\n\nWith its advanced Acoustic Echo Cancellation (AEC) technology, the reSpeaker XVF3800 44mm can distinguish voice commands from audio playback, enabling seamless voice interaction even while music is playing. 🔊\n\nWatch it in action as it performs three key tasks:\nWake Word Detection: Recognizes wake words even with background music playing.\nVoice Interruption: Responds to your voice and interrupts ongoing audio playback.\nVoice Command Recognition: Accurately captures and recognizes voice commands without needing to stop the music.\n\nPowered by the XMOS XVF3800 voice processor and a 4-microphone array, this compact solution makes full-duplex voice interaction more practical for real-world embedded applications.\n\nFrom interactive robots and smart speakers to voice-enabled AI devices, experience more natural and responsive voice control with reSpeaker!",
+  "links": [
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-p-7086.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-XIAO-ESP32S3-Plus-p-7088.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-p-7087.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-XIAO-ESP32S3-Plus-p-7089.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XVF3800-44mm-Speaker-Expansion-p-7090.html",
+      ""
+    ]
+  ]
+}
