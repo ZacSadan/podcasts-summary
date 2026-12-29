@@ -1,0 +1,35 @@
+{
+  "id": "yt:video:c2YlYYmCo-I",
+  "feed_name": "Seeed Studio",
+  "feed_type": "youtube_rss",
+  "title": "NEW LAUNCH: reSpeaker XVF3800 44mm - Pickup Range Test + Wake Word Detection",
+  "author": "Seeed Studio",
+  "url": "https://www.youtube.com/watch?v=c2YlYYmCo-I",
+  "published": "2026-12-28T10:52:38+00:00",
+  "generated": "2026-12-29T17:31:38.457564+00:00",
+  "hebrew": "**הצגת המוצר ויכולותיו**\n\n*   הפרק מציג את reSpeaker XVF3800 44mm, ממשק קול תמציתי שתוכנן ליישומים כמו מכשירי בית חכם, עוזרים קוליים, רובוטיקה ו-embedded AI. *   מכשיר זה כולל מערך של 4 מיקרופונים המופעל על ידי מעבד הקול XMOS XVF3800, ומאפשר אינטראקציה קולית אמינה ב-360° באמצעות טכנולוגיות מתקדמות של beamforming ועיבוד קול. **בדיקות ביצועים וזמינות**\n\n*   מבחנים הדגימו את יכולות הקליטה הקולית מרחוק שלו, והראו זיהוי מילת הפעלה מהיר ומדויק ממרחקים של 1m, 3m או אפילו מעל 5m ללא דיבור ישירות אל המיקרופון.",
+  "english": "**Product Introduction and Capabilities**\n\n*   The episode introduces the reSpeaker XVF3800 44mm, a compact Voice Interface designed for applications like smart home devices, voice assistants, robotics, and embedded AI.\n*   This device features a 4-mic array powered by the XMOS XVF3800 voice processor, enabling reliable 360° voice interaction through advanced beamforming and voice processing technologies.\n\n**Performance Testing and Availability**\n\n*   Testing demonstrated its far-field voice pickup capabilities, showing fast and accurate wake word detection from distances of 1m, 3m, or even over 5m without direct speaking into the microphone.\n*   Various configurations are available for purchase:\n    *   reSpeaker XVF3800 44mm (link provided)\n    *   With XIAO ESP32S3 Plus (link provided)\n    *   With Case (link provided)\n    *   With XIAO ESP32S3 Plus + Case (link provided)\n    *   Speaker Expansion module (link provided).",
+  "description": "Meet the new reSpeaker XVF3800 44mm: A compact Voice Interface for Interactive Voice AI!!!\n\nThis 4-mic array is designed for smart home devices, voice assistants, robotics, and embedded AI applications. 🤖✨\n\n\n🛒 reSpeaker XVF3800 44mm: \nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-p-7086.html\n🛒 reSpeaker XVF3800 44mm with XIAO ESP32S3 Plus:\nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-XIAO-ESP32S3-Plus-p-7088.html\n🛒 reSpeaker XVF3800 44mm with Case:\nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-p-7087.html\n🛒 reSpeaker XVF3800 44mm with XIAO ESP32S3 Plus + Case:\nhttps://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-XIAO-ESP32S3-Plus-p-7089.html\n🛒 reSpeaker XVF3800 44mm Speaker Expansion: \nhttps://www.seeedstudio.com/reSpeaker-XVF3800-44mm-Speaker-Expansion-p-7090.html\n\n\nIn this video, we're putting its far-field voice pickup capabilities to the test!\n\nHow far can it hear you? Whether you're standing 1m, 3m, or even 5m+ away, the reSpeaker XVF3800 44mm delivers fast and accurate wake word detection, capturing your voice from a distance without needing to speak directly into the microphone. 🗣️\n\nPowered by the XMOS XVF3800 voice processor and a 4-microphone array, it combines advanced beamforming and voice processing technologies to enable reliable 360° voice interaction, even in challenging environments.\n\n#SeeedStudio #reSpeaker #MicrophoneArray #XMOS #VoiceAI #SoundAI #EdgeAI #VoiceInterface #SmartHome #HomeAssistant #ESPHome #XIAO #ESP32S3 #VoiceAssistant #VoiceControl #reSpeakerForInteractiveVoiceAI #TheAIHardwarePartner",
+  "links": [
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-p-7086.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-XIAO-ESP32S3-Plus-p-7088.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-p-7087.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XMOS-XVF3800-4-Mics-Array-44mm-With-Case-XIAO-ESP32S3-Plus-p-7089.html",
+      ""
+    ],
+    [
+      "https://www.seeedstudio.com/reSpeaker-XVF3800-44mm-Speaker-Expansion-p-7090.html",
+      ""
+    ]
+  ]
+}
