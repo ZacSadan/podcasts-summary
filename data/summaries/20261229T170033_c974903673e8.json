@@ -1,0 +1,43 @@
+{
+  "id": "yt:video:wOmJ4DvvEuI",
+  "feed_name": "ai_free_men",
+  "feed_type": "youtube_rss",
+  "title": "סיכום יומי בינה מלאכותית | 28.12.2026 | איך 3 פיקסלים גרמו ל־AI לקרוא 8 בתור 3?",
+  "author": "AI בעברית",
+  "url": "https://www.youtube.com/watch?v=wOmJ4DvvEuI",
+  "published": "2026-12-28T19:24:39+00:00",
+  "generated": "2026-12-29T17:00:33.893968+00:00",
+  "hebrew": "**ניסוי זיהוי כתב יד ו-AI**\n\n*   חזרה על ניסוי עם 10,000 תמונות ספרות בכתב יד בדצמבר.\n*   בדיקה שוב רק של ציורים שנשארו שלמים לאחר הזזה, בהתאם לשיטת מיילס קרנמר על MNIST.\n*   הוכח כי תוכנה בגודל 154 בייטים יכולה לקרוא כתב יד באמצעות שינוי מיקום הציור והמילוי באפסים של השטח הפנוי.\n*   מספר התמונות שנכללו בבדיקה החוזרת היה 9,406 כאשר שלוש העמודות האחרונות היו ריקות.\n\n**השוואות טכנולוגיות ומוצרים**\n\n*   עלויות ה-Kimi מתייחסות למיליון יחידות קלט בכל מסלול, והוספת שאלות חדשות או כתיבה למטמון עשויים להיות בתשלום נפרד.\n*   הצגת הדמיות תלת־ממד של מוצרים לקראת CES 2027 כוללת את התנור החכם של סמסונג ואת המצלמה והיד של LG Innotek.\n*   נדון ירידה פי 50 במחיר הקלט במודל החדש של Kimi.\n\n**משאבים נוספים**\n\n*   ניתנו קישורים למיילס קרנמר, מאגר תמונות MNIST ב-keras.io, ולפרסומי סמסונג ו-LG Innotek בנוגע ל-CES 2027.\n*   הקישור Moonphase Flip והמידע על Kimi K3.2 Flash הוצגו גם הם בהקשר של הדיון הטכנולוגי.",
+  "english": "",
+  "description": "כתבנו 8. המחשב קרא 8. הזזנו את הציור שלוש משבצות ימינה, ופתאום הוא קרא 3. אם שתי הלולאות עדיין שם, איך זה קרה?\n\nבסיכום היומי של 28 בדצמבר חזרנו על הניסוי עם 10,000 תמונות של ספרות בכתב יד. בסוף הפרק בדקנו שוב רק את הציורים שנשארו שלמים אחרי ההזזה.\n\n00:00 איך תוכנה של 154 בייטים קוראת כתב יד?\n01:21 מה קורה כשמכסים את המגש בתנור החכם של סמסונג?\n02:41 שתי כוסות קפה ומצלמה בכף היד של רובוט\n03:57 למה להוסיף עוד מסך לגב הטלפון?\n05:08 מתי קלט עולה פי 50 פחות במודל החדש של Kimi?\n06:28 מבחן שלושת הפיקסלים ותוצאות הבדיקה החוזרת\n\nאיך בדקנו\nהרצנו במחשב שלנו את שיטת הזיהוי שפרסם מיילס קרנמר על קבוצת המבחן של MNIST. הזזנו את הציורים ימינה ללא גלישה לצד השני ומילאנו באפסים את השטח שהתפנה. בבדיקה החוזרת נכללו רק 9,406 תמונות שבהן שלוש העמודות האחרונות היו ריקות. התוצאות שייכות למסווג הזה ולמבחן הזה. גודל הקוד אינו כולל את Python ואת NumPy.\n\nהקטעים על המוצרים הם הדמיות תלת־ממד לפי פרסומי החברות לקראת CES 2027. מבחן הקפה וסיפור העוגה הם דוגמאות שלנו. המחירים של Kimi מתייחסים למיליון יחידות קלט בכל מסלול. שאלות חדשות, כתיבה למטמון והפקת תשובות עשויות לעלות בנפרד.\n\nמקורות וקריאה נוספת\nמיילס קרנמר והמסווג הזעיר\nhttps://x.com/MilesCranmer/status/2137236204248764563\nמאגר התמונות\nhttps://keras.io/api/datasets/mnist/\nהתנור של סמסונג\nhttps://www.prnewswire.com/news-releases/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027-302974356.html\nהמצלמה והיד של LG Innotek\nhttps://www.prnewswire.com/news-releases/lg-innotek-to-unveil-innovative-solutions-for-the-physical-ai-era-at-ces-2027-302975177.html\nMoonphase Flip\nhttps://hellomoonphase.com/\nKimi K3.2 Flash\nhttps://x.com/Kimi_Moonshot/status/2137580165806903682\nhttps://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\n\n#בינהמלאכותית #AI #רובוטיקה",
+  "links": [
+    [
+      "https://x.com/MilesCranmer/status/2137236204248764563",
+      "X"
+    ],
+    [
+      "https://keras.io/api/datasets/mnist/",
+      "MNIST digits classification dataset"
+    ],
+    [
+      "https://www.prnewswire.com/news-releases/samsung-to-unveil-new-bespoke-ai-appliances-designed-to-make-better-use-of-space-and-time-at-ces-2027-302974356.html",
+      "Samsung To Unveil New Bespoke AI Appliances Designed To Make Better Use of Space and Time at CES 2027"
+    ],
+    [
+      "https://www.prnewswire.com/news-releases/lg-innotek-to-unveil-innovative-solutions-for-the-physical-ai-era-at-ces-2027-302975177.html",
+      "LG Innotek to Unveil Innovative Solutions for the Physical AI Era at CES 2027"
+    ],
+    [
+      "https://hellomoonphase.com/",
+      ""
+    ],
+    [
+      "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "X"
+    ],
+    [
+      "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "Kimi K3.2 Flash - Kimi API Platform"
+    ]
+  ]
+}
