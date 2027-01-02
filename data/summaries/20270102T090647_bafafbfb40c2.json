@@ -1,0 +1,23 @@
+{
+  "id": "yt:video:jf0ozCo9nx0",
+  "feed_name": "ai_free_men",
+  "feed_type": "youtube_rss",
+  "title": "הארי פוטר מצא עשרה פני. האם בינה מלאכותית הייתה מוצאת את המשפחה שלו?",
+  "author": "AI בעברית",
+  "url": "https://www.youtube.com/watch?v=jf0ozCo9nx0",
+  "published": "2027-01-01T08:48:59+00:00",
+  "generated": "2027-01-02T09:06:47.429322+00:00",
+  "hebrew": "**ניסוי חיפוש מידע מבוסס דמיון**\n\n*   הצגת ניסיון בבדיקת מערכת שמדרגת התאמות, המציגה תשובה משכנעת גם ללא ידע על נכונותה.\n*   המחקר השתמש ברשומות מומצאות בלבד ולא כלל פרטים של אנשים אמיתיים או מידע ממקורות חיים.\n*   הניסוי התייחס לעלילת הפרק הראשון בסדרת הארי פוטר, \"הארי פוטר ואבן החכמים\".\n*   ניתן קישור לתקציר הרשמי של פרק אחד מ-HBO Harry Potter and the Philosopher's Stone.\n*   מקורות נוספים כללו את הקישורים https://www.harrypotter.com/features/the-boy-who-lived-hbo-harry-potter-and-the-philosophers-stone-episode-one-recap וכן https://scikit-learn.org/stable/modules/neighbors.html בנוגע לעקרונות החיפוש לפי דמיון.",
+  "english": "",
+  "description": "רמז קטן בפנקס הטלפונים של הפרק הראשון בסדרת הארי פוטר מוביל לניסוי בחיפוש מידע. בדקנו איך מערכת שמדרגת התאמות יכולה לספק תשובה משכנעת בלי לדעת אם היא נכונה. כל הרשומות בניסוי מומצאות, ללא פרטים של אנשים אמיתיים. כולל פרטים מעלילת הפרק הראשון.\n\nהארי פוטר ואבן החכמים, פרק שני. תקציר הפרק הרשמי ועקרונות החיפוש לפי דמיון\nhttps://www.harrypotter.com/features/the-boy-who-lived-hbo-harry-potter-and-the-philosophers-stone-episode-one-recap\nhttps://scikit-learn.org/stable/modules/neighbors.html",
+  "links": [
+    [
+      "https://www.harrypotter.com/features/the-boy-who-lived-hbo-harry-potter-and-the-philosophers-stone-episode-one-recap",
+      "Harry Potter | The Boy Who Lived: A deep dive into Harry Potter and the Philosopher’s Stone Episode One | Wizarding Worl"
+    ],
+    [
+      "https://scikit-learn.org/stable/modules/neighbors.html",
+      "1.6. Nearest Neighbors — scikit-learn 1.10.0 documentation"
+    ]
+  ]
+}
