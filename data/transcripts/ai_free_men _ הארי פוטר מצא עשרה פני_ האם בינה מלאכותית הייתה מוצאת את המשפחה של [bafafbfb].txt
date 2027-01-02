@@ -1,0 +1,15 @@
+Feed: ai_free_men
+Episode: הארי פוטר מצא עשרה פני. האם בינה מלאכותית הייתה מוצאת את המשפחה שלו?
+Method: description
+Language: he
+Words: 57
+URL: https://www.youtube.com/watch?v=jf0ozCo9nx0
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+רמז קטן בפנקס הטלפונים של הפרק הראשון בסדרת הארי פוטר מוביל לניסוי בחיפוש מידע. בדקנו איך מערכת שמדרגת התאמות יכולה לספק תשובה משכנעת בלי לדעת אם היא נכונה. כל הרשומות בניסוי מומצאות, ללא פרטים של אנשים אמיתיים. כולל פרטים מעלילת הפרק הראשון.
+
+הארי פוטר ואבן החכמים, פרק שני. תקציר הפרק הרשמי ועקרונות החיפוש לפי דמיון
+https://www.harrypotter.com/features/the-boy-who-lived-hbo-harry-potter-and-the-philosophers-stone-episode-one-recap
+https://scikit-learn.org/stable/modules/neighbors.html

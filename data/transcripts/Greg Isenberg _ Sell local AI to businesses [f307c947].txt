@@ -1,0 +1,61 @@
+Feed: Greg Isenberg
+Episode: Sell local AI to businesses
+Method: description
+Language: en
+Words: 728
+URL: https://www.youtube.com/shorts/LMwuGYBamsE
+
+--- TRANSCRIPT ---
+
+[SHOW NOTES]
+Ras Mic comes back on the pod to talk through where we see opportunity in 2027. He sorts ideas by barrier to entry: the easier a business is to start, the better you have to be to win. From there we get into four bets, which are fine-tuning small models for companies, selling proprietary data, building mobile apps, and making hardware and physical products. We cover who pays, where to start, and what makes each one difficult.
+
+Key Points
+
+• Easy-to-start businesses demand excellence, and harder ones give you room to experiment.
+• A small fine-tuned model can beat frontier models at one specific task and run on a machine the client owns.
+• Mic's first fine-tune scored 82% against the base model's 97%, then reached 100% after eight or nine rounds.
+• Data from micro niches like pharmacies or tractor financing can be cleaned, packaged, and licensed.
+• Mic would build for normies if he had to make money quickly.
+• Physical products stop the scroll, which brings down your cost of acquisition.
+
+Numbered Section Summaries
+
+1. The Barrier-to-Entry Test 
+
+Mic puts AI agencies that build websites for small businesses at the easy end of his spectrum, where your design, marketing, and pricing all have to be exceptional. He compares it to waiting tables, a job most people can get and only the best servers make great money doing. He wants builders to push toward the harder end and ask an agent for help along the way, which is how he built his first PC with Skydive.
+
+2. Fine-Tuning as a Service 
+
+Fine-tuning means taking a pre-trained model and training it further on a specialized data set. Mic is working with a Brazilian law firm that is barred from using frontier models, so an open-weight model trained on Brazilian law fits the job. For companies that want sensitive data kept in-house, he'd bundle in a $10,000 to $20,000 machine, and I'd add a monthly management fee of around $300 per employee for audits and model updates.
+
+3. The Data Gold Rush 
+
+I passed on investing in Firecrawl and Treg, which both supply data to agents, and going into 2027 I'm looking hard at proprietary data sets in micro niches. Mic would approach businesses that have been around a while, offer to anonymize and sell their data to the labs, and give them a percentage. He likes pharmacies because the owners all talk to each other, and I'd go as specific as financing for John Deere tractors.
+
+4. The Case for Mobile Apps 
+
+I think mobile apps are a big opportunity in 2027, and Mic had already tweeted the same thing. People are downloading apps with an AI component, solved categories are open again, and children are shipping production-grade apps. I ask if this is what Warren Buffett calls a cigar butt, a business with a few puffs left, and my best guess is one to two incredible years before you have to reinvent yourself.
+
+5. Building for Normies 
+
+Mic sees three bubbles: people on X who try every new release, corporate workers with a company AI subscription, and normies on TikTok, Instagram, and Facebook. He says the first group can build what you build, and the model labs often turn whatever gets traction there into a product release. His case for normies is his wife, who found a baby tracking app through moms on TikTok and paid for the year, even though Mic thinks he could build it in two or three prompts.
+
+6. Hardware, Physical Products, and a Bonus 
+
+Mic says you can message a manufacturer in China and have a prototype in three weeks, and he bought a robot arm that taps a phone with a stylus so his agent can use one while he's out. I'd widen the idea to physical products in general, because a creator can hold one up on camera and stop the scroll. My bonus pick is Apple Watch apps, since I look for app stores with high demand and low supply.
+
+The #1 tool to find startup ideas/trends - https://www.ideabrowser.com
+
+LCA helps Fortune 500s and fast-growing startups build their future - from Warner Music to Fortnite to Dropbox. We turn 'what if' into reality with AI, apps, and next-gen products https://latecheckout.agency/
+
+FIND ME ON SOCIAL
+
+X/Twitter: https://twitter.com/gregisenberg
+Instagram: https://instagram.com/gregisenberg/
+LinkedIn: https://www.linkedin.com/in/gisenberg/
+
+FIND MIC ON SOCIAL
+
+X/Twitter: https://x.com/Rasmic
+Youtube: https://www.youtube.com/@rasmic
